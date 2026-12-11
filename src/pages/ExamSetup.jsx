@@ -6,10 +6,11 @@ import { toast } from '../components/ui.jsx';
 
 const PRESETS = [
   { name: 'General Aptitude Test', category: 'General Aptitude (Sample)', minutes: 60, rows: { Mathematics: 25, 'English Language': 25 } },
-  { name: 'First Bank-style aptitude test', category: 'First Bank Aptitude', minutes: 40,
-    rows: { 'Critical Reasoning': 10, 'Verbal Reasoning': 15, 'Word Relationships': 10, Vocabulary: 10, Spelling: 5 } },
+  { name: 'First Bank-style aptitude test', category: 'First Bank Aptitude', minutes: 45,
+    rows: { 'Critical Reasoning': 10, 'Verbal Reasoning': 12, 'Numerical Reasoning': 12, 'Word Relationships': 6, Vocabulary: 6, Spelling: 4 } },
   { name: 'Workforce Ability Test', category: 'Workforce Ability Test', minutes: 50,
-    rows: { 'Verbal Reasoning': 20, 'Critical Reasoning': 15, 'Numerical Reasoning': 10, 'English Usage': 3, 'General Knowledge': 2 } },
+    rows: { 'Verbal Reasoning': 15, 'Critical Reasoning': 12, 'Numerical Reasoning': 18, 'English Usage': 3, 'General Knowledge': 2 } },
+  { name: 'Numerical reasoning drill', category: 'All', minutes: 25, rows: { 'Numerical Reasoning': 20 } },
   { name: 'Mixed quick test', category: 'All', minutes: 15, rows: { 'Critical Reasoning': 5, 'Verbal Reasoning': 5, Vocabulary: 5 } },
 ];
 

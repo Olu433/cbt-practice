@@ -2,14 +2,14 @@
 
 A static, browser-only computer-based-test (CBT) platform for practising multiple-choice aptitude questions. It runs timed exams with one question at a time, survives refreshes, and shows results by subject, a review of mistakes with explanations, bookmarks, revision drills and your progress over time. There is no server: everything is stored in the browser.
 
-It ships with **674 exam-ready questions** taken from your First Bank and Workforce Ability Test PDFs (plus 51 demo Mathematics/English questions), and **57 more in a review queue** that need your decision first. See [`IMPORT_REPORT.md`](IMPORT_REPORT.md) for what was imported, corrected, flagged, merged or skipped, and why.
+It ships with **820 exam-ready questions** taken from your First Bank and Workforce Ability Test PDFs (plus 51 demo Mathematics/English questions), including 146 numerical-reasoning questions shown with their data tables, and **74 more in a review queue** that need your decision first. See [`IMPORT_REPORT.md`](IMPORT_REPORT.md) for what was imported, corrected, flagged, merged or skipped, and why.
 
 ## Quick start
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # 24 unit tests (selection, shuffling, scoring, timer, persistence, importers, bank integrity)
+npm test           # 27 unit tests (selection, shuffling, scoring, timer, persistence, importers, data tables, bank integrity)
 npm run build      # production build in dist/
 npm run preview    # serve the build locally
 ```
@@ -84,14 +84,26 @@ Keyboard in an exam: `←`/`→` move · `A`–`E` or `1`–`5` answer · `X` cl
       "answer": "B",
       "explanation": "20/100 × 500 = 100",
       "image": null,
+      "exhibits": null,
       "shuffleOptions": true
     }
   ]
 }
 ```
 
+For data-interpretation questions, add one or more tables in `exhibits`; they appear above the question:
+
+```json
+"exhibits": [
+  { "title": "Motorcycle sales (Model TT950)",
+    "columns": ["Country", "Jan", "Feb", "Total"],
+    "rows": [["Germany", 34, 47, 81], ["UK", 40, 44, 84]],
+    "note": "Values read from the original chart." }
+]
+```
+
 - `options` may also be an array (`["50","100",…]`); `answer` may be a letter, a zero-based index or the exact option text.
-- `difficulty` is `Easy`, `Medium` or `Hard`. `image` is any URL (or a `data:` URL) for a diagram.
+- `difficulty` is `Easy`, `Medium` or `Hard`. Questions with different `exhibits` are never treated as duplicates of each other. `image` is any URL (or a `data:` URL) for a diagram.
 - Duplicates are detected by content (passage + question + option set, ignoring ids, case and option order), so importing the same bank twice adds nothing.
 - Complete questions go straight into the bank. Anything with a missing or unmatched answer, too few options, or unreadable content goes to the review queue — nothing is silently dropped.
 - A template is at `public/data/sample-import.json` (also downloadable from the Import tab).

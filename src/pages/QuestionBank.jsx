@@ -8,6 +8,7 @@ import { uniqueSorted, normalizeQuestion } from '../lib/questions.js';
 import { IMPORTERS, detectType, prepareImport } from '../lib/importers/index.js';
 import { uid } from '../lib/random.js';
 import { QuestionEditor } from '../components/QuestionEditor.jsx';
+import { Exhibit } from '../components/Exhibit.jsx';
 import { Tabs, Confirm, Empty, Modal, toast } from '../components/ui.jsx';
 
 export default function QuestionBank({ query }) {
@@ -76,10 +77,11 @@ function Browse({ questions }) {
             <li key={q.id} className="qrow">
               <div className="grow">
                 <button className="linklike qrow-text" onClick={() => setOpen(open === q.id ? null : q.id)} aria-expanded={open === q.id}>{q.question}</button>
-                <p className="small muted">{q.id} · {q.subject} · {q.topic} · {q.difficulty}{q.edited ? ' · edited' : ''}{qstats[q.id] ? ` · answered ${qstats[q.id].seen}×, ${qstats[q.id].correct} right` : ''}</p>
+                <p className="small muted">{q.id} · {q.subject} · {q.topic} · {q.difficulty}{q.exhibits?.length ? ' · with data table' : ''}{q.edited ? ' · edited' : ''}{qstats[q.id] ? ` · answered ${qstats[q.id].seen}×, ${qstats[q.id].correct} right` : ''}</p>
                 {open === q.id && (
                   <div className="qdetail">
                     {q.passage && <p className="passage small">{q.passage}</p>}
+                    {q.exhibits?.map((t, i) => <Exhibit key={i} table={t} />)}
                     <ol className="opts-static">{Object.entries(q.options).map(([k, v]) => <li key={k} className={k === q.answer ? 'right' : ''}><b>{k}.</b> {v}{k === q.answer && ' — correct'}</li>)}</ol>
                     <p className="small">{q.explanation || <span className="muted">No explanation provided.</span>}</p>
                     {q.source && <p className="fine">Source: {q.source}</p>}

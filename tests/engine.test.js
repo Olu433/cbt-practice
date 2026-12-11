@@ -128,6 +128,21 @@ describe('question normalisation and duplicates', () => {
   });
 });
 
+describe('data tables', () => {
+  const table = { title: 'Sales', columns: ['Month', 'Units'], rows: [['Jan', 34], ['Feb', 47]] };
+  it('keeps data tables when normalising and flags malformed ones', () => {
+    const { question, problems } = normalizeQuestion({ question: 'Total?', options: ['81', '80'], answer: 'A', exhibits: [table] });
+    expect(problems).toEqual([]);
+    expect(question.exhibits[0].rows).toEqual([['Jan', 34], ['Feb', 47]]);
+    expect(normalizeQuestion({ question: 'x', options: ['1', '2'], answer: 'A', exhibits: [{ rows: 'oops' }] }).problems).toContain('A data table is not in the expected format');
+  });
+  it('treats the same question with different data as different questions', () => {
+    const a = { ...mk('A', 'N'), exhibits: [table] };
+    const b = { ...mk('A', 'N'), exhibits: [{ ...table, rows: [['Jan', 35]] }] };
+    expect(fingerprint(a)).not.toBe(fingerprint(b));
+  });
+});
+
 describe('text importer', () => {
   it('parses numbered questions, inline options, answers and explanations', () => {
     const txt = `1) What is 20% of 500?\nA. 50\nB. 100\nC. 150\nD. 200\nAnswer: B\nExplanation: 20/100 × 500 = 100\n\n2) Pick the odd one\nA. cat B. dog C. car D. cow\nCorrect Answer : Option C\n3) No answer here\nA. yes\nB. no`;
@@ -148,6 +163,14 @@ describe('built-in question bank', () => {
   it('has unique ids and no duplicate content', () => {
     expect(new Set(bank.map((q) => q.id)).size).toBe(bank.length);
     expect(new Set(bank.map(fingerprint)).size).toBe(bank.length);
+  });
+  it('every table-based numerical question carries its data table', () => {
+    const numeric = bank.filter((q) => q.subject === 'Numerical Reasoning' && q.topic === 'Data interpretation');
+    expect(numeric.length).toBeGreaterThan(130);
+    for (const q of numeric) {
+      expect(q.exhibits?.length, q.id).toBeGreaterThan(0);
+      for (const t of q.exhibits) expect(t.rows.length, q.id).toBeGreaterThan(0);
+    }
   });
   it('supports the 25 + 25 Mathematics / English example exam', () => {
     const { picked, shortfalls } = selectQuestions(bank, { distribution: [{ subject: 'Mathematics', count: 25 }, { subject: 'English Language', count: 25 }], rng: createRng(5) });

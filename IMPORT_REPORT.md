@@ -2,14 +2,15 @@
 
 Generated from the 7 uploaded PDFs plus a demo set of 51 sample questions (Mathematics and English Language).
 
-- **Approved and ready for exams:** 674
-- **In the review queue (need your decision):** 57
+- **Approved and ready for exams:** 820
+- **In the review queue (need your decision):** 74
 
 ## Approved questions by category and subject
 
 | Category | Subject | Questions |
 |---|---|---|
 | First Bank Aptitude | Critical Reasoning | 30 |
+| First Bank Aptitude | Numerical Reasoning | 95 |
 | First Bank Aptitude | Spelling | 137 |
 | First Bank Aptitude | Verbal Reasoning | 80 |
 | First Bank Aptitude | Vocabulary | 157 |
@@ -19,8 +20,16 @@ Generated from the 7 uploaded PDFs plus a demo set of 51 sample questions (Mathe
 | Workforce Ability Test | Critical Reasoning | 26 |
 | Workforce Ability Test | English Usage | 4 |
 | Workforce Ability Test | General Knowledge | 3 |
-| Workforce Ability Test | Numerical Reasoning | 14 |
+| Workforce Ability Test | Numerical Reasoning | 65 |
 | Workforce Ability Test | Verbal Reasoning | 55 |
+
+## Numerical questions with data tables
+
+The charts and tables in the PDFs are images, so Claude transcribed them from the page images into data tables that show with each question (163 questions; 146 approved). Every answer was then recomputed from the transcribed data and compared with the booklet's key; disagreements are listed under *Flagged*.
+
+- Bar and line charts were read by eye, as a candidate would, so those values are approximate. Each such table says so.
+- Pie charts became tables of percentages; the bar charts of warranty claims and optional extras became percentage tables.
+- First Bank numerical Q97 and Q99 repeat Q96 and Q9 word for word and were merged.
 
 ## Corrected during import (still approved)
 
@@ -53,18 +62,25 @@ Generated from the 7 uploaded PDFs plus a demo set of 51 sample questions (Mathe
 - `WF4-34` — Could not be verified. BusinessDay reported external reserves of about $48.45 billion on 6 June 2013, which does not match the keyed range (E). Check the source before approving.
 - `WF4-44` — The puzzle cannot be solved as printed: the third line gives DIAMOND48, but the source's working gives 6, and the rule behind the symbols is not explained. Fix or reject.
 - `WF5-*` — Workforce Ability Test 5 is a question booklet with no answers. All of its text-based items (39, after one duplicate was merged) are in the review queue; most carry an unverified suggested answer.
+- `FB-N-035` — Worked from the table, the answer matches none of the options (the booklet keys A). Fix the options or reject.
+- `FB-N-052` — The booklet keys B, but working from the table gives D. Proposed answer set to D; please check.
+- `FB-N-091` — The booklet keys A, but working from the table gives E. Proposed answer set to E; please check.
+- `WF3-N39` — The booklet's solution stops before stating an answer. Working from the table gives A; proposed answer set to A. Please check.
+- `WF3-N41` — The booklet's solution stops before stating an answer. Working from the table gives C; proposed answer set to C. Please check.
+- `WF4-N20` — The booklet's solution stops before stating an answer. Working from the table gives E; proposed answer set to E. Please check.
+- `WF4-N24` — The booklet's solution stops before stating an answer. Working from the table gives D; proposed answer set to D. Please check.
 
 ## Duplicates merged
 
 - First Bank Verbal Q331 appears twice in the source — kept once.
 - `WF3-19` is the same question as `WF2-19` — merged (kept `WF2-19`).
 - `WF5-26` is the same question as `WF4-26` — merged (kept `WF4-26`).
+- `FB-N-097` is the same question as `FB-N-096` — merged (kept `FB-N-096`).
+- `FB-N-099` is the same question as `FB-N-009` — merged (kept `FB-N-009`).
 
 ## Not imported (and why)
 
 - First Bank — Abstract Reasoning Q1–90: the figures are images in the PDF and the text gives only explanations, so there is nothing to show as a question.
-- First Bank — Numerical Reasoning Q1–100: every question refers to a table or chart that is an image in the PDF; without the data the questions cannot be answered.
 - Workforce Tests 1–3 — Abstract Q21–30 (figure series, images only).
-- Workforce Tests 1–3 — Numerical Q36–50 and Workforce Tests 4–5 — Numerical Q16–25 (data tables are images).
 - First Bank Verbal Q189–190 and Q484–485, and Workforce Test 4 Q41, are missing from the source PDFs.
 - The two First Bank PDFs you uploaded are byte-for-byte identical, so they were imported once.

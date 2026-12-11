@@ -6,7 +6,7 @@ import { LETTERS } from '../lib/examEngine.js';
 export function QuestionEditor({ initial, onSave, onCancel, saveLabel = 'Save', extraActions, subjects = [], categories = [] }) {
   const [q, setQ] = useState(() => ({
     category: '', subject: '', topic: '', difficulty: 'Medium', passage: '', question: '', explanation: '', image: '',
-    shuffleOptions: true, ...initial, options: { ...(initial?.options || { A: '', B: '', C: '', D: '' }) },
+    shuffleOptions: true, ...initial, exhibitsText: initial?.exhibits?.length ? JSON.stringify(initial.exhibits, null, 1) : '', options: { ...(initial?.options || { A: '', B: '', C: '', D: '' }) },
   }));
   const [errors, setErrors] = useState([]);
   const set = (k, v) => setQ((x) => ({ ...x, [k]: v }));
@@ -23,7 +23,12 @@ export function QuestionEditor({ initial, onSave, onCancel, saveLabel = 'Save', 
 
   function submit(e) {
     e.preventDefault();
-    const { question, problems } = normalizeQuestion({ ...q, image: q.image || null }, {});
+    let exhibits = null;
+    if (q.exhibitsText.trim()) {
+      try { exhibits = JSON.parse(q.exhibitsText); } catch { setErrors(['Data tables: this is not valid JSON.']); return; }
+    }
+    const { exhibitsText, ...rest } = q;
+    const { question, problems } = normalizeQuestion({ ...rest, exhibits, image: q.image || null }, {});
     if (problems.length) { setErrors(problems); return; }
     onSave({ ...initial, ...question, id: initial?.id || question.id });
   }
@@ -40,6 +45,12 @@ export function QuestionEditor({ initial, onSave, onCancel, saveLabel = 'Save', 
       <datalist id="dl-cat">{categories.map((c) => <option key={c} value={c} />)}</datalist>
       <datalist id="dl-sub">{subjects.map((c) => <option key={c} value={c} />)}</datalist>
       <label className="field">Passage (optional)<textarea rows="3" value={q.passage || ''} onChange={(e) => set('passage', e.target.value)} /></label>
+      <details open={!!q.exhibitsText}>
+        <summary className="small">Data tables (for numerical questions)</summary>
+        <label className="field">Tables as JSON — e.g. [{"{"}"title": "Sales", "columns": ["Month", "Units"], "rows": [["Jan", 34], ["Feb", 47]], "note": null{"}"}]
+          <textarea rows="6" className="mono" value={q.exhibitsText} onChange={(e) => set('exhibitsText', e.target.value)} spellCheck="false" />
+        </label>
+      </details>
       <label className="field">Question<textarea rows="3" value={q.question} onChange={(e) => set('question', e.target.value)} required /></label>
       <fieldset className="opt-edit">
         <legend>Options — select the correct answer</legend>

@@ -8,7 +8,8 @@ const norm = (s) => clean(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 /** Stable content fingerprint: same passage + question + option set => duplicate, whatever the id or option order. */
 export function fingerprint(q) {
   const opts = Object.values(q.options || {}).map(norm).sort().join('|');
-  return `${norm(q.passage)}#${norm(q.question)}#${opts}`;
+  const data = q.exhibits?.length ? norm(JSON.stringify(q.exhibits)) : '';
+  return `${norm(q.passage)}${data}#${norm(q.question)}#${opts}`;
 }
 
 const LETTER_REF = /\b[Oo]ption\s*\(?[A-H]\b|\([A-H]\s?\)|\b[A-H]\s+is\s+(?:the\s+)?(?:best|correct|right)|answers? [A-H]\b/;
@@ -46,6 +47,7 @@ export function normalizeQuestion(raw, defaults = {}) {
     answer,
     explanation,
     image: q.image || null,
+    exhibits: normalizeExhibits(q.exhibits, problems),
     shuffleOptions: q.shuffleOptions ?? !LETTER_REF.test(explanation),
     source: clean(q.source) || null,
     flags: Array.isArray(q.flags) ? q.flags : [],
@@ -56,6 +58,15 @@ export function normalizeQuestion(raw, defaults = {}) {
   if (Object.keys(options).length < 2) problems.push('Needs at least two options');
   if (!out.answer) problems.push(q.answer || q.correct ? 'Answer does not match any option' : 'No correct answer given');
   return { question: out, problems };
+}
+
+/** Data tables shown with a question: [{ title, columns: [..], rows: [[..]], note }] */
+export function normalizeExhibits(ex, problems = []) {
+  if (ex == null || (Array.isArray(ex) && !ex.length)) return null;
+  const list = Array.isArray(ex) ? ex : [ex];
+  const ok = list.filter((t) => t && Array.isArray(t.rows) && t.rows.every(Array.isArray));
+  if (ok.length !== list.length) problems.push('A data table is not in the expected format');
+  return ok.length ? ok.map((t) => ({ title: clean(t.title) || null, columns: Array.isArray(t.columns) ? t.columns.map(String) : null, rows: t.rows, note: clean(t.note) || null })) : null;
 }
 
 function capital(s) { s = String(s).toLowerCase(); return s.charAt(0).toUpperCase() + s.slice(1); }

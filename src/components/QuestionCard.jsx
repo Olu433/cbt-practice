@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { LETTERS } from '../lib/examEngine.js';
 import { Icon } from './ui.jsx';
+import { Exhibit } from './Exhibit.jsx';
 
 /**
  * Renders one question. `order` is the display order of the original option keys, so the
@@ -23,12 +24,15 @@ export function QuestionCard({ q, order, selected, onSelect, reveal = false, num
           </button>
         )}
       </header>
-      {q.passage && (
-        <section className="passage">
+      {(q.passage || q.exhibits?.length > 0) && (
+        <section className={`passage ${q.exhibits?.length ? 'data' : ''}`}>
           <button className="passage-toggle" onClick={() => setPassageOpen((o) => !o)} aria-expanded={passageOpen}>
-            {passageOpen ? 'Hide passage' : 'Show passage'}
+            {passageOpen ? (q.exhibits?.length ? 'Hide data' : 'Hide passage') : (q.exhibits?.length ? 'Show data' : 'Show passage')}
           </button>
-          {passageOpen && <p>{q.passage}</p>}
+          {passageOpen && <>
+            {q.passage && <p>{q.passage}</p>}
+            {q.exhibits?.map((t, i) => <Exhibit key={i} table={t} />)}
+          </>}
         </section>
       )}
       <p className="qtext">{q.question}</p>

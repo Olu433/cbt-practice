@@ -276,6 +276,20 @@ button.qrow-text:hover { text-decoration: underline; }
 .explain h4 { font-size: .85rem; color: var(--ink-2); margin: 12px 0 4px; }
 .explain p { max-width: 72ch; }
 
+/* ---------- data tables for numerical questions */
+.passage.data { border-left-color: var(--primary); }
+.exhibit { margin: 12px 0 0; }
+.exhibit figcaption { font-weight: 650; font-size: .9rem; margin-bottom: 6px; }
+.exhibit-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.exhibit table { border-collapse: collapse; font-size: .875rem; background: var(--surface); font-variant-numeric: tabular-nums; min-width: 100%; }
+.exhibit th, .exhibit td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; white-space: nowrap; }
+.exhibit thead th { background: var(--surface-2); font-weight: 600; font-size: .8rem; white-space: normal; vertical-align: bottom; }
+.exhibit tbody th { font-weight: 500; }
+.exhibit .num { text-align: right; }
+.exhibit tr.total th, .exhibit tr.total td { font-weight: 700; border-top: 2px solid var(--ink-3); }
+.exhibit-note { font-size: .8rem; color: var(--ink-3); margin: 6px 0 0; }
+textarea.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .8rem; }
+
 /* ---------- exam */
 .exam { min-height: 100vh; display: flex; flex-direction: column; }
 .exam-bar { position: sticky; top: 0; z-index: 10; display: grid; grid-template-columns: minmax(0, 1fr) minmax(160px, 260px) auto auto; gap: 18px; align-items: center;

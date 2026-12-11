@@ -26,6 +26,7 @@ def find(pat, start=0):
 cr_start = find(r"Critical Reasoning$", 18)
 vr_start = find(r"Aptitude Test for Graduates - Verbal Reasoning")
 ab_start = find(r"Aptitude Test for Graduates - Abstract Reasoning")
+nr_start = find(r"Aptitude Test for Graduates - Numerical Reasoning")
 
 ITEM = re.compile(r"^(\d{1,3})\)\s*(.*)$")
 OPT = re.compile(r"^\.?\s*([A-E])\s*[.,]\s*(.*)$|^\.([A-E])\s+(.*)$")
@@ -88,5 +89,6 @@ cr = [parse_item(i) for i in split_items(clean(src[cr_start + 1: vr_start]))]
 vr = [parse_item(i) for i in split_items(clean(src[vr_start + 1: ab_start]))]
 out["critical"] = cr
 out["verbal"] = vr
+out["numerical"] = [parse_item(i) for i in split_items(clean(src[nr_start + 1:]))]
 json.dump(out, open(sys.argv[2], "w"), indent=1, ensure_ascii=False)
 print(len(cr), len(vr))

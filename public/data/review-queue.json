@@ -2,11 +2,12 @@
  "meta": {
   "version": 1,
   "generated": "2026-12-11",
-  "count": 57
+  "count": 74
  },
  "questions": [
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "The first statement alone means that: One tenth of the tank will be emptied per minute when valve 1 is opened. But since we have no information about the rate of emptying for valve 2, the first statement alone is insufficient. The second statement alone means that: One twentieth of the tank will be emptied per minute when valve 2 is opened. But since we have no information about the rate of emptying for valve 1, the second statement alone is insufficient. However, using both statements we know that one tenth plus one twentieth of the tank is being drained per minute when both valves are open. By adding these two fractions and calculating the reciprocal we can obtain the time in minutes that it takes to drain the tank with both valves open. Since both statements together are sufficient, but neither statement alone is sufficient to answer the question, option D is the correct answer. Note that you do not need to actually calculate the result – only to deduce that you need both pieces of information to do so.",
    "difficulty": "Hard",
    "image": null,
@@ -33,6 +34,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "The first statement alone is sufficient because it means that: Molly fills 300 bottles and Jim fills 600 bottles in 30 minutes. Therefore, it would take Molly 90 minutes to fill 900 bottles. The second statement alone is sufficient because it means that: Jim would fill 900 bottles in 45 minutes. This means that Jim's work rate is 20 bottles per minute. So, in the 30 minutes working together Jim will fill 600 of the bottles. Therefore Molly will fill 300 bottles in 30 minutes or 900 bottles in 90 minutes. Since each statement alone is sufficient to answer the question, Option D is the correct answer. Note that you do not need to actually calculate the result – only to deduce that you need both pieces of information to do so.",
    "difficulty": "Hard",
    "image": null,
@@ -59,6 +61,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "Heard is the collective noun for cows. Pod is the collective noun for dolphins.",
    "difficulty": "Medium",
    "image": null,
@@ -84,6 +87,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -109,6 +113,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -134,6 +139,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -159,6 +165,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Easy",
    "image": null,
@@ -184,6 +191,7 @@
   },
   {
    "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "exhibits": null,
    "explanation": "Profit = Half of Bisco Solution's Income = ½ of 180,000 = ½ x 180,000 = N90,000 V.A.T = 17% of 90,000 (We use 17% because Bisco is not registered with VISCO Tax) = N15,300 (C)",
    "difficulty": "Medium",
    "image": null,
@@ -210,6 +218,7 @@
   },
   {
    "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "exhibits": null,
    "explanation": "Total Income = 50,000 + 25,000 + 40,000 = N115,000 V.A.T = 15% of 115,000 = N17,250 (A)",
    "difficulty": "Medium",
    "image": null,
@@ -236,6 +245,7 @@
   },
   {
    "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "exhibits": null,
    "explanation": "Since Casper is registered with Visco (Tax rate = 15%) V.A.T = 15% of 40,000(Since no cost is incurred) = N6,000(D)",
    "difficulty": "Medium",
    "image": null,
@@ -262,6 +272,7 @@
   },
   {
    "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "exhibits": null,
    "explanation": "If Annex and co is not registered(V.A.T =17%) V.A.T = 17% of 100,000 = N17,000",
    "difficulty": "Medium",
    "image": null,
@@ -288,6 +299,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "Correct Answer: D This answer highlights something that made Samuel's fishing performance uniquely different than his teammates. Moreover, Samuel did not make the choice to fish with alternative bait--his captain ordered him to do it. If Samuel made the choice to fish with alternative bait, it would be his poor fishing judgment that would be at fault. Similarly, the answer makes clear that no other fisherman on Samuel's boat faced the same predicament.",
    "difficulty": "Hard",
    "image": null,
@@ -314,6 +326,7 @@
   },
   {
    "passage": "In the United Kingdom, shops include VAT (Value Added Tax) in the price of the goods they sell, so the VAT is paid by the buyer. Take the normal VAT rate as 15% of your selling price.",
+   "exhibits": null,
    "explanation": "Since the V.A.T is 15%. The V.A.T amount = 15% of 84.00 = £12.6",
    "difficulty": "Medium",
    "image": null,
@@ -340,6 +353,7 @@
   },
   {
    "passage": "The Federal Inland Revenue Service (FIRS) charges VAT of 5% on the annual profit of all businesses in Nigeria. If you miss VAT for a year and are caught, you pay 7% for the missed year(s) and the present year. 2012 figures (₦): Kings Business Centre — income 500,000, expense 45,000; Shakespeare e-Centre — income 780,000, expense 70,000; Wisdom Cyber Café — income 550,000, expense 50,000. Annual profit = income − expense.",
+   "exhibits": null,
    "explanation": "Income increase by 10% in 2013 = 1.10 x 550,000 = 605,000 Income increase by 10% in 2014 = 1.10 x 605,000 = 665,500 Expense increase by 5% in 2013 = 1.05 x 50,000 = 52,500 Expense increase by 5% in 2014 = 1.05 x 50,000 = 55,125 Profit = Annual Income (2014) – Annual Expense (2014) = 665,500 - 55,125 = 609,875 V.A.T in 2014 = 5% of 609,875 = 30,493.75",
    "difficulty": "Medium",
    "image": null,
@@ -366,6 +380,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "An 'infringement' of the law is a breach of it.",
    "difficulty": "Easy",
    "image": null,
@@ -392,6 +407,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "Right Option is Depositor's Attention Required (A)",
    "difficulty": "Medium",
    "image": null,
@@ -418,6 +434,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "The Right Option is E",
    "difficulty": "Medium",
    "image": null,
@@ -444,6 +461,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "The Bolden figure are the answers of each equation -8 + 10 = 2 20 – 14 = 6 4 + 2 = 6 The Value of DIAMOND is 6",
    "difficulty": "Hard",
    "image": null,
@@ -470,6 +488,7 @@
   },
   {
    "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -494,6 +513,7 @@
   },
   {
    "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -518,6 +538,7 @@
   },
   {
    "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -542,6 +563,7 @@
   },
   {
    "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -566,6 +588,7 @@
   },
   {
    "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -590,6 +613,7 @@
   },
   {
    "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -614,6 +638,7 @@
   },
   {
    "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -638,6 +663,7 @@
   },
   {
    "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -662,6 +688,7 @@
   },
   {
    "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -686,6 +713,7 @@
   },
   {
    "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -710,6 +738,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -736,6 +765,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -762,6 +792,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -788,6 +819,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -814,6 +846,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -840,6 +873,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -866,6 +900,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -892,6 +927,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -918,6 +954,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -944,6 +981,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -970,6 +1008,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -996,6 +1035,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1022,6 +1062,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1048,6 +1089,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1074,6 +1116,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1100,6 +1143,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1126,6 +1170,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1152,6 +1197,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1178,6 +1224,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1204,6 +1251,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1230,6 +1278,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1256,6 +1305,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1282,6 +1332,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1308,6 +1359,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1334,6 +1386,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1360,6 +1413,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1386,6 +1440,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1412,6 +1467,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1438,6 +1494,7 @@
   },
   {
    "passage": null,
+   "exhibits": null,
    "explanation": "",
    "difficulty": "Medium",
    "image": null,
@@ -1461,6 +1518,1526 @@
    },
    "answer": "E",
    "source": "Workforce Ability Test 5 (PDF), Q50"
+  },
+  {
+   "passage": "The table shows total sales for three models of SUV and the percentage of customers who specified additional equipment when buying from the dealer network.",
+   "exhibits": [
+    {
+     "title": "Additional equipment specified by customers (% of each model's buyers)",
+     "columns": [
+      "Model (units sold)",
+      "Air conditioning",
+      "Cruise control",
+      "Body kit",
+      "Alloy wheels"
+     ],
+     "rows": [
+      [
+       "LandRanger (4,278)",
+       "80%",
+       "60%",
+       "10%",
+       "40%"
+      ],
+      [
+       "FreeRanger (10,804)",
+       "70%",
+       "50%",
+       "20%",
+       "60%"
+      ],
+      [
+       "SportRanger (7,762)",
+       "87%",
+       "30%",
+       "60%",
+       "70%"
+      ],
+      [
+       "Price per item",
+       "$375",
+       "$220",
+       "$350",
+       "$210"
+      ],
+      [
+       "Profit margin",
+       "40%",
+       "40%",
+       "30%",
+       "50%"
+      ]
+     ],
+     "note": "Values read from the original chart."
+    }
+   ],
+   "explanation": "Body kits fitted: 20% of 10,804 = 2,161. Revenue 2,161 × $350 = $756,350; profit at 30% = $226,905. Doubling the number fitted adds about $226,900, which matches none of the options.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "Worked from the table, the answer matches none of the options (the booklet keys A). Fix the options or reject.",
+   "id": "FB-N-035",
+   "category": "First Bank Aptitude",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "How much extra profit would be generated if dealers doubled the number of Body Kits fitted when they sold a FreeRanger?",
+   "options": {
+    "A": "$2,268",
+    "B": "$4,534",
+    "C": "$1,130",
+    "D": "$1,238",
+    "E": "$226"
+   },
+   "answer": null,
+   "source": "First Bank Past Questions & Answers (PDF), Numerical Reasoning, Q35"
+  },
+  {
+   "passage": "The table shows the sales of three types of switch over three months.",
+   "exhibits": [
+    {
+     "title": "Switch sales",
+     "columns": [
+      "Switch",
+      "Jan units",
+      "Jan value ($)",
+      "Feb units",
+      "Feb value ($)",
+      "Mar units",
+      "Mar value ($)"
+     ],
+     "rows": [
+      [
+       "ZXC43",
+       32,
+       480,
+       40,
+       600,
+       48,
+       720
+      ],
+      [
+       "ZXC53",
+       45,
+       585,
+       45,
+       585,
+       45,
+       585
+      ],
+      [
+       "ZXC63",
+       12,
+       240,
+       14,
+       280,
+       18,
+       340
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "ZXC43: 9 × $15 = $135. ZXC53: 8 × $13 = $104. Total $239.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The booklet keys B, but working from the table gives D. Proposed answer set to D; please check.",
+   "id": "FB-N-052",
+   "category": "First Bank Aptitude",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "An order for 9 ZXC43 switches and 8 ZXC53 switches could not be processed in time to be added to the March figures. How much revenue would this have added?",
+   "options": {
+    "A": "$224",
+    "B": "$242",
+    "C": "$248",
+    "D": "$239",
+    "E": "$226"
+   },
+   "answer": "D",
+   "source": "First Bank Past Questions & Answers (PDF), Numerical Reasoning, Q52"
+  },
+  {
+   "passage": "The table shows imports of three types of steel over six months.",
+   "exhibits": [
+    {
+     "title": "Steel imports, January to June (thousands of tons)",
+     "columns": [
+      "Month",
+      "Coil",
+      "Sheet",
+      "Scrap"
+     ],
+     "rows": [
+      [
+       "Jan",
+       30,
+       40,
+       32
+      ],
+      [
+       "Feb",
+       31,
+       37,
+       34
+      ],
+      [
+       "Mar",
+       32,
+       36,
+       31
+      ],
+      [
+       "Apr",
+       34,
+       36,
+       30
+      ],
+      [
+       "May",
+       36,
+       34,
+       32
+      ],
+      [
+       "Jun",
+       38,
+       34,
+       31
+      ],
+      [
+       "Average cost per ton (6 months)",
+       "$320",
+       "$256",
+       "$175"
+      ]
+     ],
+     "note": "Values read from the original chart."
+    }
+   ],
+   "explanation": "Sheet Jan–Mar: 40 + 37 + 36 = 113. Coil: 30 + 31 + 32 = 93. Difference 113 − 93 = 20 thousand tons.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The booklet keys A, but working from the table gives E. Proposed answer set to E; please check.",
+   "id": "FB-N-091",
+   "category": "First Bank Aptitude",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "What was the difference (in thousands of tons) between coil steel and sheet steel imports in the first 3 months of the year?",
+   "options": {
+    "A": "10",
+    "B": "16",
+    "C": "18",
+    "D": "19",
+    "E": "20"
+   },
+   "answer": "E",
+   "source": "First Bank Past Questions & Answers (PDF), Numerical Reasoning, Q91"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Non-European stores",
+     "columns": [
+      "Product",
+      "Stores selling it",
+      "Current month's sales ($)",
+      "Price per unit ($)"
+     ],
+     "rows": [
+      [
+       "DE45*",
+       14,
+       "35,000",
+       175
+      ],
+      [
+       "PU20*",
+       9,
+       "20,000",
+       200
+      ],
+      [
+       "AE25",
+       6,
+       "13,000",
+       130
+      ],
+      [
+       "PU10**",
+       5,
+       "24,000",
+       150
+      ],
+      [
+       "FD24**",
+       7,
+       "9,000",
+       180
+      ]
+     ],
+     "note": "* Promotional offer: 3 for the price of 2. ** Promotional offer: 4 for the price of 3."
+    },
+    {
+     "title": "European stores",
+     "columns": [
+      "Product",
+      "Stores selling it",
+      "Current month's sales (€)",
+      "Price per unit (€)"
+     ],
+     "rows": [
+      [
+       "DE45",
+       26,
+       "21,000",
+       150
+      ],
+      [
+       "PU20",
+       19,
+       "30,000",
+       160
+      ],
+      [
+       "AE25",
+       11,
+       "24,500",
+       200
+      ],
+      [
+       "PU10",
+       9,
+       "18,700",
+       110
+      ],
+      [
+       "FD24",
+       13,
+       "14,700",
+       90
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Units sold = sales ÷ price. Non-European: DE45 200, PU20 100, AE25 100, PU10 160, FD24 50. European: DE45 140, PU20 187.5, AE25 122.5, PU10 170, FD24 163. Combined: DE45 340 is the highest.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "The booklet's solution stops before stating an answer. Working from the table gives A; proposed answer set to A. Please check.",
+   "id": "WF3-N39",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Combining European and non-European sales, which products generated the highest number of product units sold? Use the non-promotional sales prices shown.",
+   "options": {
+    "A": "DE45",
+    "B": "PU20",
+    "C": "AE25",
+    "D": "PU10",
+    "E": "FD24"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 3 (PDF), Q39"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Number of employees — parent company's 5 subsidiaries",
+     "columns": [
+      "",
+      "2005",
+      "2006",
+      "2007",
+      "2008",
+      "2009"
+     ],
+     "rows": [
+      [
+       "Subsidiary 1",
+       "1,538",
+       "1,584",
+       "1,573",
+       "1,585",
+       "1,614"
+      ],
+      [
+       "Subsidiary 2",
+       "1,107",
+       "1,084",
+       "1,060",
+       "1,068",
+       "962"
+      ],
+      [
+       "Subsidiary 3",
+       "1,340",
+       "1,384",
+       "1,393",
+       "1,398",
+       "1,412"
+      ],
+      [
+       "Subsidiary 4",
+       "1,505",
+       "1,495",
+       "1,528",
+       "1,548",
+       "1,583"
+      ],
+      [
+       "Subsidiary 5",
+       "1,010",
+       "980",
+       "946",
+       "997",
+       "1,029"
+      ],
+      [
+       "Parent company: % working part-time",
+       "12.0",
+       "8.1",
+       "8.0",
+       "5.4",
+       "5.0"
+      ]
+     ],
+     "note": "The parent company's entire workforce is made up of the employees of its five subsidiaries."
+    }
+   ],
+   "explanation": "Subsidiary 4, 2007–2009: (1,528 + 1,548 + 1,583) ÷ 3 = 1,553.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "The booklet's solution stops before stating an answer. Working from the table gives C; proposed answer set to C. Please check.",
+   "id": "WF3-N41",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Between which three years was there an average of 1,553 employees for one of the Subsidiary Companies?",
+   "options": {
+    "A": "2005-2007 Subsidiary 1",
+    "B": "2006-2008 Subsidiary 1",
+    "C": "2007-2009 Subsidiary 4",
+    "D": "2007-2009 Subsidiary 1",
+    "E": "None of these"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 3 (PDF), Q41"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "UK operations of Gills & Tines Ltd, full year to 31 December (£ millions)",
+     "columns": [
+      "",
+      "2009",
+      "2008",
+      "2007",
+      "2006"
+     ],
+     "rows": [
+      [
+       "Net interest",
+       325.2,
+       309.5,
+       319.7,
+       313.8
+      ],
+      [
+       "Other income",
+       64.2,
+       51.8,
+       52,
+       51.7
+      ],
+      [
+       "Fair value gains",
+       18.0,
+       39.9,
+       29.7,
+       31.1
+      ],
+      [
+       "Admin costs",
+       277.8,
+       231,
+       285.9,
+       283.5
+      ],
+      [
+       "Loan impairment costs",
+       15.0,
+       57.8,
+       6.1,
+       5.9
+      ],
+      [
+       "Profit before tax",
+       114.6,
+       112.4,
+       109.4,
+       107.2
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Average profit before tax 2006–2009 = (114.6 + 112.4 + 109.4 + 107.2) ÷ 4 = 110.9. After 21% tax: 110.9 × 0.79 ≈ £87.6 million.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "The booklet's solution stops before stating an answer. Working from the table gives E; proposed answer set to E. Please check.",
+   "id": "WF4-N20",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "If corporation tax of 21% was applied each year to the Profit Before Tax, what was the average net profit across 2006-2009?",
+   "options": {
+    "A": "£110.9 million",
+    "B": "£114.6 million",
+    "C": "£115.6 million",
+    "D": "£86.4 million",
+    "E": "£87.6 million"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 4 (PDF), Q20"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Expenses by department (£)",
+     "columns": [
+      "Department",
+      "Staff",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Annual expense budget"
+     ],
+     "rows": [
+      [
+       "HR",
+       3,
+       "1,053",
+       "1,680",
+       "1,305",
+       "1,346",
+       "6,500"
+      ],
+      [
+       "Marketing",
+       6,
+       "4,790",
+       "3,706",
+       "3,652",
+       "4,309",
+       "16,000"
+      ],
+      [
+       "Sales",
+       12,
+       "6,825",
+       "6,021",
+       "5,091",
+       "5,245",
+       "22,500"
+      ],
+      [
+       "IT",
+       5,
+       "1,160",
+       "1,042",
+       "938",
+       "956",
+       "4,500"
+      ],
+      [
+       "Finance",
+       7,
+       "4,257",
+       "4,830",
+       "4,545",
+       "4,463",
+       "20,000"
+      ],
+      [
+       "R&D",
+       4,
+       "1,169",
+       "1,009",
+       "1,755",
+       "1,821",
+       "6,000"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Finance spent 4,257 + 4,830 + 4,545 + 4,463 = £18,095. Receipts cover 14,476 ÷ 18,095 = 80%, so 20% has no receipts.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "The booklet's solution stops before stating an answer. Working from the table gives D; proposed answer set to D. Please check.",
+   "id": "WF4-N24",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "The Finance Department has receipts for £14,476 of its annual expenses. What percentage of the Finance Department's annual expenses do not have receipts?",
+   "options": {
+    "A": "5%",
+    "B": "10%",
+    "C": "15%",
+    "D": "20%",
+    "E": "25%"
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 4 (PDF), Q24"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Monthly figures (£)",
+     "columns": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+     ],
+     "rows": [
+      [
+       "Total sales",
+       "136,000",
+       "135,000",
+       "136,500",
+       "156,000",
+       "145,000"
+      ],
+      [
+       "Operating expenses",
+       "61,000",
+       "63,000",
+       "65,000",
+       "50,000",
+       "55,000"
+      ],
+      [
+       "Income",
+       "75,000",
+       "72,000",
+       "71,500",
+       "106,000",
+       "90,000"
+      ],
+      [
+       "Current assets",
+       "66,500",
+       "63,000",
+       "65,000",
+       "68,000",
+       "66,000"
+      ],
+      [
+       "Property assets",
+       "36,000",
+       "35,500",
+       "36,000",
+       "38,000",
+       "36,500"
+      ],
+      [
+       "Fixed assets",
+       "38,000",
+       "34,000",
+       "32,000",
+       "45,000",
+       "40,000"
+      ],
+      [
+       "Total assets",
+       "140,500",
+       "132,500",
+       "133,000",
+       "151,000",
+       "142,500"
+      ],
+      [
+       "Liabilities",
+       "34,400",
+       "35,600",
+       "33,000",
+       "35,000",
+       "33,500"
+      ]
+     ],
+     "note": "Working capital to total assets ratio = (current assets − liabilities) ÷ total assets."
+    }
+   ],
+   "explanation": "Asset turnover = sales ÷ fixed assets: Jan 3.58, Feb 3.97, Mar 4.27, Apr 3.47, May 3.63. April is lowest.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer D was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N16",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Which month has the lowest asset turnover value? (Use the formula Asset Turnover = Total Sales / Fixed Assets)",
+   "options": {
+    "A": "January",
+    "B": "February",
+    "C": "March",
+    "D": "April",
+    "E": "May"
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 5 (PDF), Q16"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Monthly figures (£)",
+     "columns": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+     ],
+     "rows": [
+      [
+       "Total sales",
+       "136,000",
+       "135,000",
+       "136,500",
+       "156,000",
+       "145,000"
+      ],
+      [
+       "Operating expenses",
+       "61,000",
+       "63,000",
+       "65,000",
+       "50,000",
+       "55,000"
+      ],
+      [
+       "Income",
+       "75,000",
+       "72,000",
+       "71,500",
+       "106,000",
+       "90,000"
+      ],
+      [
+       "Current assets",
+       "66,500",
+       "63,000",
+       "65,000",
+       "68,000",
+       "66,000"
+      ],
+      [
+       "Property assets",
+       "36,000",
+       "35,500",
+       "36,000",
+       "38,000",
+       "36,500"
+      ],
+      [
+       "Fixed assets",
+       "38,000",
+       "34,000",
+       "32,000",
+       "45,000",
+       "40,000"
+      ],
+      [
+       "Total assets",
+       "140,500",
+       "132,500",
+       "133,000",
+       "151,000",
+       "142,500"
+      ],
+      [
+       "Liabilities",
+       "34,400",
+       "35,600",
+       "33,000",
+       "35,000",
+       "33,500"
+      ]
+     ],
+     "note": "Working capital to total assets ratio = (current assets − liabilities) ÷ total assets."
+    }
+   ],
+   "explanation": "June sales 145,000 × 1.08 = 156,600; operating expenses 55,000 × 0.93 = 51,150. Income = £105,450.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N17",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Compared to May's figures, Total sales for June show an increase of 8% and Operating expenses show a decrease of 7%. What is June's Income?",
+   "options": {
+    "A": "£105,450",
+    "B": "£95,450",
+    "C": "£85,450",
+    "D": "£75,450",
+    "E": "Can't tell from the data"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q17"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Monthly figures (£)",
+     "columns": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+     ],
+     "rows": [
+      [
+       "Total sales",
+       "136,000",
+       "135,000",
+       "136,500",
+       "156,000",
+       "145,000"
+      ],
+      [
+       "Operating expenses",
+       "61,000",
+       "63,000",
+       "65,000",
+       "50,000",
+       "55,000"
+      ],
+      [
+       "Income",
+       "75,000",
+       "72,000",
+       "71,500",
+       "106,000",
+       "90,000"
+      ],
+      [
+       "Current assets",
+       "66,500",
+       "63,000",
+       "65,000",
+       "68,000",
+       "66,000"
+      ],
+      [
+       "Property assets",
+       "36,000",
+       "35,500",
+       "36,000",
+       "38,000",
+       "36,500"
+      ],
+      [
+       "Fixed assets",
+       "38,000",
+       "34,000",
+       "32,000",
+       "45,000",
+       "40,000"
+      ],
+      [
+       "Total assets",
+       "140,500",
+       "132,500",
+       "133,000",
+       "151,000",
+       "142,500"
+      ],
+      [
+       "Liabilities",
+       "34,400",
+       "35,600",
+       "33,000",
+       "35,000",
+       "33,500"
+      ]
+     ],
+     "note": "Working capital to total assets ratio = (current assets − liabilities) ÷ total assets."
+    }
+   ],
+   "explanation": "(Current assets − liabilities) ÷ total assets: Jan 0.228, Feb 0.207, Mar 0.241, Apr 0.219, May 0.228. March is highest.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N18",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Which month has the highest Working capital to Total assets ratio?",
+   "options": {
+    "A": "January",
+    "B": "February",
+    "C": "March",
+    "D": "April",
+    "E": "May"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q18"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Monthly figures (£)",
+     "columns": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+     ],
+     "rows": [
+      [
+       "Total sales",
+       "136,000",
+       "135,000",
+       "136,500",
+       "156,000",
+       "145,000"
+      ],
+      [
+       "Operating expenses",
+       "61,000",
+       "63,000",
+       "65,000",
+       "50,000",
+       "55,000"
+      ],
+      [
+       "Income",
+       "75,000",
+       "72,000",
+       "71,500",
+       "106,000",
+       "90,000"
+      ],
+      [
+       "Current assets",
+       "66,500",
+       "63,000",
+       "65,000",
+       "68,000",
+       "66,000"
+      ],
+      [
+       "Property assets",
+       "36,000",
+       "35,500",
+       "36,000",
+       "38,000",
+       "36,500"
+      ],
+      [
+       "Fixed assets",
+       "38,000",
+       "34,000",
+       "32,000",
+       "45,000",
+       "40,000"
+      ],
+      [
+       "Total assets",
+       "140,500",
+       "132,500",
+       "133,000",
+       "151,000",
+       "142,500"
+      ],
+      [
+       "Liabilities",
+       "34,400",
+       "35,600",
+       "33,000",
+       "35,000",
+       "33,500"
+      ]
+     ],
+     "note": "Working capital to total assets ratio = (current assets − liabilities) ÷ total assets."
+    }
+   ],
+   "explanation": "April–June total = 3 × 150,000 = 450,000. June = 450,000 − 151,000 − 142,500 = £156,500.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N19",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "If the average value of Total assets between the months of April to June is £150,000, what is the value of Total assets in June?",
+   "options": {
+    "A": "£154,500",
+    "B": "£155,000",
+    "C": "£155,500",
+    "D": "£156,000",
+    "E": "£156,500"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q19"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Monthly figures (£)",
+     "columns": [
+      "",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+     ],
+     "rows": [
+      [
+       "Total sales",
+       "136,000",
+       "135,000",
+       "136,500",
+       "156,000",
+       "145,000"
+      ],
+      [
+       "Operating expenses",
+       "61,000",
+       "63,000",
+       "65,000",
+       "50,000",
+       "55,000"
+      ],
+      [
+       "Income",
+       "75,000",
+       "72,000",
+       "71,500",
+       "106,000",
+       "90,000"
+      ],
+      [
+       "Current assets",
+       "66,500",
+       "63,000",
+       "65,000",
+       "68,000",
+       "66,000"
+      ],
+      [
+       "Property assets",
+       "36,000",
+       "35,500",
+       "36,000",
+       "38,000",
+       "36,500"
+      ],
+      [
+       "Fixed assets",
+       "38,000",
+       "34,000",
+       "32,000",
+       "45,000",
+       "40,000"
+      ],
+      [
+       "Total assets",
+       "140,500",
+       "132,500",
+       "133,000",
+       "151,000",
+       "142,500"
+      ],
+      [
+       "Liabilities",
+       "34,400",
+       "35,600",
+       "33,000",
+       "35,000",
+       "33,500"
+      ]
+     ],
+     "note": "Working capital to total assets ratio = (current assets − liabilities) ÷ total assets."
+    }
+   ],
+   "explanation": "Average Jan–May = 708,500 ÷ 5 = 141,700. Twelve months × 141,700 = £1,700,400.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N20",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "If the average monthly sales for the first five months of the year was the same for the months of June to December, what was the total annual sales?",
+   "options": {
+    "A": "£1,500,400",
+    "B": "£1,600,400",
+    "C": "£1,700,400",
+    "D": "£1,800,400",
+    "E": "£1,900,400"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q20"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Laptop costs and prices",
+     "columns": [
+      "Model",
+      "Manufacturing cost (£)",
+      "Design cost (£)",
+      "UK price (£)",
+      "Sale price as fraction of normal UK price"
+     ],
+     "rows": [
+      [
+       "Adelphi",
+       165,
+       60,
+       400,
+       "1/2"
+      ],
+      [
+       "Adele",
+       140,
+       90,
+       350,
+       "3/4"
+      ],
+      [
+       "Faze",
+       120,
+       60,
+       380,
+       "2/5"
+      ],
+      [
+       "Stunn",
+       145,
+       115,
+       420,
+       "1/2"
+      ],
+      [
+       "Brete",
+       195,
+       130,
+       650,
+       "2/3"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Manufacturing − design as % of manufacturing: Adelphi 64%, Adele 36%, Faze 50%, Stunn 20.7%, Brete 33%. None is under 20%.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N21",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "For which laptop, or laptops, is the difference between the manufacturing cost and the design cost less than 20% of the manufacturing cost?",
+   "options": {
+    "A": "Brete",
+    "B": "Stunn and Adelphi",
+    "C": "Adelphi",
+    "D": "Stunn",
+    "E": "None of these"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q21"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Laptop costs and prices",
+     "columns": [
+      "Model",
+      "Manufacturing cost (£)",
+      "Design cost (£)",
+      "UK price (£)",
+      "Sale price as fraction of normal UK price"
+     ],
+     "rows": [
+      [
+       "Adelphi",
+       165,
+       60,
+       400,
+       "1/2"
+      ],
+      [
+       "Adele",
+       140,
+       90,
+       350,
+       "3/4"
+      ],
+      [
+       "Faze",
+       120,
+       60,
+       380,
+       "2/5"
+      ],
+      [
+       "Stunn",
+       145,
+       115,
+       420,
+       "1/2"
+      ],
+      [
+       "Brete",
+       195,
+       130,
+       650,
+       "2/3"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Using the normal UK price: mark-up Adele 120, Stunn 160, Adelphi 175, Faze 200, Brete 325.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N22",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Put the laptop models in order of increasing mark-up (Mark-up = Price – Costs).",
+   "options": {
+    "A": "Adele, Adelphi, Stunn, Faze, Brete",
+    "B": "Adele, Stunn, Brete, Adelphi, Faze",
+    "C": "Adele, Stunn, Adelphi, Faze, Brete",
+    "D": "Stunn, Adele, Adelphi, Brete, Faze",
+    "E": "Adele, Stunn, Adelphi, Brete, Faze"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q22"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Laptop costs and prices",
+     "columns": [
+      "Model",
+      "Manufacturing cost (£)",
+      "Design cost (£)",
+      "UK price (£)",
+      "Sale price as fraction of normal UK price"
+     ],
+     "rows": [
+      [
+       "Adelphi",
+       165,
+       60,
+       400,
+       "1/2"
+      ],
+      [
+       "Adele",
+       140,
+       90,
+       350,
+       "3/4"
+      ],
+      [
+       "Faze",
+       120,
+       60,
+       380,
+       "2/5"
+      ],
+      [
+       "Stunn",
+       145,
+       115,
+       420,
+       "1/2"
+      ],
+      [
+       "Brete",
+       195,
+       130,
+       650,
+       "2/3"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "At normal UK prices one of each costs 400 + 350 + 380 + 420 + 650 = £2,200, so £220,000 means 100 of each. (At sale prices the answer is not a whole number.)",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N23",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "If the same number of each model was sold last month and total sales were £220,000, how many of each model were sold?",
+   "options": {
+    "A": "200",
+    "B": "2510",
+    "C": "100",
+    "D": "2150",
+    "E": "Cannot Say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q23"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Laptop costs and prices",
+     "columns": [
+      "Model",
+      "Manufacturing cost (£)",
+      "Design cost (£)",
+      "UK price (£)",
+      "Sale price as fraction of normal UK price"
+     ],
+     "rows": [
+      [
+       "Adelphi",
+       165,
+       60,
+       400,
+       "1/2"
+      ],
+      [
+       "Adele",
+       140,
+       90,
+       350,
+       "3/4"
+      ],
+      [
+       "Faze",
+       120,
+       60,
+       380,
+       "2/5"
+      ],
+      [
+       "Stunn",
+       145,
+       115,
+       420,
+       "1/2"
+      ],
+      [
+       "Brete",
+       195,
+       130,
+       650,
+       "2/3"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "Sale prices: Adele £262.50, Faze £152, Stunn £210, Brete £433.33. A = £19,688; B = 150 × £105 = £15,750; C = £7,600 + £10,500 = £18,100; D = £19,500; E = £18,900. A is highest.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N24",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "Which of the following would generate the highest total amount at the sale prices shown?",
+   "options": {
+    "A": "75 Adele laptops on sale",
+    "B": "150 Adele laptops at a further 60% reduction to the sale price",
+    "C": "50 Faze and 50 Stunn laptops on sale",
+    "D": "45 Brete laptops on sale",
+    "E": "90 Stunn laptops on sale"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q24"
+  },
+  {
+   "passage": null,
+   "exhibits": [
+    {
+     "title": "Laptop costs and prices",
+     "columns": [
+      "Model",
+      "Manufacturing cost (£)",
+      "Design cost (£)",
+      "UK price (£)",
+      "Sale price as fraction of normal UK price"
+     ],
+     "rows": [
+      [
+       "Adelphi",
+       165,
+       60,
+       400,
+       "1/2"
+      ],
+      [
+       "Adele",
+       140,
+       90,
+       350,
+       "3/4"
+      ],
+      [
+       "Faze",
+       120,
+       60,
+       380,
+       "2/5"
+      ],
+      [
+       "Stunn",
+       145,
+       115,
+       420,
+       "1/2"
+      ],
+      [
+       "Brete",
+       195,
+       130,
+       650,
+       "2/3"
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "explanation": "UK sale price £380 × 2/5 = £152. US $182.40 ÷ 1.5 = £121.60. France €255.36 ÷ 1.2 = £212.80. Rounded: 152: 122: 213.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out from the table by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-N25",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Data interpretation",
+   "question": "If the sale price for a Faze laptop is $182.40 in the United States and 255.36 Euros in France, what is the sale price ratio for UK:US:France? (Use exchange rates of 1.2 Euros to the £; and 1.5$ to the £).",
+   "options": {
+    "A": "152:121:212",
+    "B": "7:6:9",
+    "C": "5:4:7",
+    "D": "4:5:7",
+    "E": "152:122:213"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q25"
   }
  ]
 }

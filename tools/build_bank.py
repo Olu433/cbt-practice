@@ -24,7 +24,7 @@ def tidy(s):
     return s
 
 def q(**kw):
-    base = dict(passage=None, explanation="", difficulty="Medium", image=None, shuffleOptions=True,
+    base = dict(passage=None, exhibits=None, explanation="", difficulty="Medium", image=None, shuffleOptions=True,
                 status="approved", flags=[], reviewNote=None)
     base.update(kw)
     base["question"] = tidy(base["question"])
@@ -300,6 +300,57 @@ patch("WF5-36", options={"A": "The author does not supply any information about 
 patch("WF5-32", reviewNote="No answer key was provided. None of the options names a central bank, which is the usual answer ('lender of last resort'). Edit the options before approving.")
 report["flagged"].append("`WF5-*` — Workforce Ability Test 5 is a question booklet with no answers. All of its text-based items (39, after one duplicate was merged) are in the review queue; most carry an unverified suggested answer.")
 
+# ---------------------------------------------------------------- Numerical questions with transcribed data tables
+from numeric import EX, fb_group, FB_VERIFY, WF_EX, WF_VERIFY, WF_OPTIONS
+JUNK = re.compile(r"\s*(View answer Discuss in forum|The table above shows.*|The pie charts? above shows.*)$")
+def num_item(id_, cat, src_label, n, question, options, src_ans, src_expl, ex_keys, intro, verify, no_key=False):
+    v, working = verify
+    if not src_ans:
+        m = re.search(r"correct answer is\s*\(?([A-E])\)", src_expl or "", re.I) or re.search(r"\(([A-E])\)\s*$", src_expl or "")
+        src_ans = m.group(1) if m else None
+    question = question.replace("1£ = $1.66; 1£ = 1.15", "£1 = $1.66; £1 = €1.15")
+    suggested = v.endswith("?"); v = v.rstrip("?")
+    kw = dict(id=id_, category=cat, subject="Numerical Reasoning", topic="Data interpretation", difficulty="Medium",
+              passage=intro, question=re.sub(r"\s*\(?\s*$", "", question), options=options, answer=v if v != "" else None,
+              explanation=working or JUNK.sub("", src_expl or ""), source=f"{src_label}, Q{n}", exhibits=[EX[k] for k in ex_keys])
+    if no_key:
+        kw.update(status="pending", flags=["answer-missing"], explanation=working or "",
+                  reviewNote=f"No answer key was provided for this booklet. Suggested answer {v} was worked out from the table by Claude and is UNVERIFIED — check it before approving.")
+    elif v == "":
+        kw.update(status="pending", answer=None, flags=["answer-doubtful"],
+                  reviewNote=f"Worked from the table, the answer matches none of the options (the booklet keys {src_ans}). Fix the options or reject.")
+    elif not src_ans:
+        kw.update(status="pending", flags=["answer-missing"],
+                  reviewNote=f"The booklet's solution stops before stating an answer. Working from the table gives {v}; proposed answer set to {v}. Please check.")
+    elif src_ans != v:
+        kw.update(status="pending", flags=["answer-doubtful"],
+                  reviewNote=f"The booklet keys {src_ans or 'nothing'}, but working from the table gives {v}. Proposed answer set to {v}; please check.")
+    item = q(**kw)
+    bank.append(item)
+    if item["status"] == "pending" and not no_key:
+        report["flagged"].append(f"`{id_}` — {item['reviewNote']}")
+
+FB_NUM_OPTS = {14: {"A": "315", "B": "350", "C": "305", "D": "330", "E": "210"}}
+for it in fb["numerical"]:
+    n = it["srcNo"]
+    ex, intro = fb_group(n)
+    opts = FB_NUM_OPTS.get(n, it["options"])
+    v = FB_VERIFY[n]; v = ("", v[1]) if v[0] == "?" else v
+    num_item(f"FB-N-{n:03d}", "First Bank Aptitude", f"{FB_SRC}, Numerical Reasoning", n, it["question"], opts, it["answer"], it["explanation"], ex, intro, v)
+
+for t, groups in WF_EX.items():
+    data = {x["no"]: x for x in json.load(open(f"wfn{t}.json"))}
+    for rng, (ex, intro) in groups.items():
+        for n in rng:
+            raw = dict(data[n])
+            if not raw["options"] and " (A)" in raw["question"]:  # options and working were run into the question text
+                stem, rest = raw["question"].split(" (A)", 1)
+                raw["question"] = stem
+                raw["explanation"] = rest[rest.find("Step 1"):] if "Step 1" in rest else ""
+            opts = WF_OPTIONS.get((t, n), {k: re.split(r"\s+(?:Tip:|2005 2007)", v)[0] for k, v in raw["options"].items()})
+            num_item(f"WF{t}-N{n:02d}", "Workforce Ability Test", wf_src(t), n, raw["question"], opts, raw["answer"], raw["explanation"],
+                     ex, intro, WF_VERIFY[(t, n)], no_key=(t == 5))
+
 # ---------------------------------------------------------------- Samples
 def num(s):
     s = s.replace("₦", "").replace(",", "").replace("%", "").replace("km/h", "").replace("km", "").replace("−", "-").strip()
@@ -319,7 +370,7 @@ for i, (topic, diff, text, opts, ans, expl) in enumerate(ENGLISH, 1):
 # ---------------------------------------------------------------- Validation, de-duplication
 def fp(x):
     norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
-    return hashlib.sha1((norm(x["passage"]) + "|" + norm(x["question"]) + "|" + "|".join(sorted(norm(v) for v in x["options"].values()))).encode()).hexdigest()
+    return hashlib.sha1((norm(x["passage"]) + norm(json.dumps(x.get("exhibits"))) + "|" + norm(x["question"]) + "|" + "|".join(sorted(norm(v) for v in x["options"].values()))).encode()).hexdigest()
 final, seen = [], {}
 for x in bank:
     k = fp(x)
@@ -352,9 +403,7 @@ json.dump({"meta": {**meta, "count": len(pending)}, "questions": pending}, open(
 # skipped (image-based) material
 report["skipped"] += [
     "First Bank — Abstract Reasoning Q1–90: the figures are images in the PDF and the text gives only explanations, so there is nothing to show as a question.",
-    "First Bank — Numerical Reasoning Q1–100: every question refers to a table or chart that is an image in the PDF; without the data the questions cannot be answered.",
     "Workforce Tests 1–3 — Abstract Q21–30 (figure series, images only).",
-    "Workforce Tests 1–3 — Numerical Q36–50 and Workforce Tests 4–5 — Numerical Q16–25 (data tables are images).",
     "First Bank Verbal Q189–190 and Q484–485, and Workforce Test 4 Q41, are missing from the source PDFs.",
     "The two First Bank PDFs you uploaded are byte-for-byte identical, so they were imported once.",
 ]
@@ -364,6 +413,12 @@ lines = ["# Import report", "", f"Generated from the 7 uploaded PDFs plus a demo
          f"- **Approved and ready for exams:** {len(approved)}", f"- **In the review queue (need your decision):** {len(pending)}", "",
          "## Approved questions by category and subject", "", "| Category | Subject | Questions |", "|---|---|---|"]
 lines += [f"| {c} | {s} | {n} |" for (c, s), n in sorted(by.items())]
+num = [x for x in final if x.get("exhibits")]
+lines += ["", "## Numerical questions with data tables", "",
+          f"The charts and tables in the PDFs are images, so Claude transcribed them from the page images into data tables that show with each question ({len(num)} questions; {sum(1 for x in num if x['status'] == 'approved')} approved). Every answer was then recomputed from the transcribed data and compared with the booklet's key; disagreements are listed under *Flagged*.",
+          "", "- Bar and line charts were read by eye, as a candidate would, so those values are approximate. Each such table says so.",
+          "- Pie charts became tables of percentages; the bar charts of warranty claims and optional extras became percentage tables.",
+          "- First Bank numerical Q97 and Q99 repeat Q96 and Q9 word for word and were merged."]
 for title, key in [("Corrected during import (still approved)", "corrected"), ("Flagged — sent to the review queue", "flagged"),
                    ("Duplicates merged", "duplicates"), ("Not imported (and why)", "skipped")]:
     lines += ["", f"## {title}", ""] + [f"- {l}" for l in report[key]]
