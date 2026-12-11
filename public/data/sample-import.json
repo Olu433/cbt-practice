@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "id": "MATH001",
+      "category": "General Aptitude (Sample)",
+      "subject": "Mathematics",
+      "topic": "Percentages",
+      "difficulty": "Medium",
+      "question": "What is 20% of 500?",
+      "options": { "A": "50", "B": "100", "C": "150", "D": "200" },
+      "answer": "B",
+      "explanation": "20/100 × 500 = 100"
+    },
+    {
+      "id": "ENG-TEMPLATE-1",
+      "category": "My Questions",
+      "subject": "English Language",
+      "topic": "Synonyms",
+      "difficulty": "Easy",
+      "passage": null,
+      "question": "Choose the word nearest in meaning to RAPID.",
+      "options": ["Slow", "Quick", "Late", "Weak"],
+      "answer": "Quick",
+      "explanation": "Rapid means happening quickly.",
+      "image": null,
+      "shuffleOptions": true
+    }
+  ]
+}

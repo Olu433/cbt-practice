@@ -1,0 +1,1466 @@
+{
+ "meta": {
+  "version": 1,
+  "generated": "2026-12-11",
+  "count": 57
+ },
+ "questions": [
+  {
+   "passage": null,
+   "explanation": "The first statement alone means that: One tenth of the tank will be emptied per minute when valve 1 is opened. But since we have no information about the rate of emptying for valve 2, the first statement alone is insufficient. The second statement alone means that: One twentieth of the tank will be emptied per minute when valve 2 is opened. But since we have no information about the rate of emptying for valve 1, the second statement alone is insufficient. However, using both statements we know that one tenth plus one twentieth of the tank is being drained per minute when both valves are open. By adding these two fractions and calculating the reciprocal we can obtain the time in minutes that it takes to drain the tank with both valves open. Since both statements together are sufficient, but neither statement alone is sufficient to answer the question, option D is the correct answer. Note that you do not need to actually calculate the result – only to deduce that you need both pieces of information to do so.",
+   "difficulty": "Hard",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "Source keys D, but its own working says both statements are needed and neither alone is enough — that is C. Proposed answer set to C; please confirm.",
+   "id": "FB-CR-027",
+   "category": "First Bank Aptitude",
+   "subject": "Critical Reasoning",
+   "topic": "Data sufficiency",
+   "question": "There are two valves at the bottom of a water tank which allow the tank to be drained. If both valves are opened, how long will it take before the tank is empty?\nStatement 1 - If only valve 1 is opened, the tank will be empty in 10 minutes.\nStatement 2 - If only valve 2 is opened, the tank will be empty in 20 minutes.\nWhich of the statements above make it possible to answer the question.",
+   "options": {
+    "A": "Statement 1 alone is sufficient, but statement 2 alone is not sufficient.",
+    "B": "Statement 2 alone is sufficient, but statement 1 alone is not sufficient.",
+    "C": "Both statements together are sufficient, but neither statement alone is sufficient.",
+    "D": "Each statement alone is sufficient.",
+    "E": "Statements 1 and 2 together are not sufficient."
+   },
+   "answer": "C",
+   "source": "First Bank Past Questions & Answers (PDF), Critical Reasoning Q27"
+  },
+  {
+   "passage": null,
+   "explanation": "The first statement alone is sufficient because it means that: Molly fills 300 bottles and Jim fills 600 bottles in 30 minutes. Therefore, it would take Molly 90 minutes to fill 900 bottles. The second statement alone is sufficient because it means that: Jim would fill 900 bottles in 45 minutes. This means that Jim's work rate is 20 bottles per minute. So, in the 30 minutes working together Jim will fill 600 of the bottles. Therefore Molly will fill 300 bottles in 30 minutes or 900 bottles in 90 minutes. Since each statement alone is sufficient to answer the question, Option D is the correct answer. Note that you do not need to actually calculate the result – only to deduce that you need both pieces of information to do so.",
+   "difficulty": "Hard",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "text-reconstructed"
+   ],
+   "reviewNote": "The start of the question is missing in the source PDF. It was rebuilt from the explanation (900 bottles, Molly and Jim). Please check the wording before approving.",
+   "id": "FB-CR-028",
+   "category": "First Bank Aptitude",
+   "subject": "Critical Reasoning",
+   "topic": "Data sufficiency",
+   "question": "Molly and Jim, working at the same time, take 30 minutes to fill 900 bottles. How long should it take Molly working by herself to fill the bottles?",
+   "options": {
+    "A": "Statement 1 alone is sufficient, but statement 2 alone is not sufficient.",
+    "B": "Statement 2 alone is sufficient, but statement 1 alone is not sufficient.",
+    "C": "Both statements together are sufficient, but neither statement alone is sufficient.",
+    "D": "Each statement alone is sufficient.",
+    "E": "Statements 1 and 2 together are not sufficient."
+   },
+   "answer": "D",
+   "source": "First Bank Past Questions & Answers (PDF), Critical Reasoning Q28"
+  },
+  {
+   "passage": null,
+   "explanation": "Heard is the collective noun for cows. Pod is the collective noun for dolphins.",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "text-reconstructed"
+   ],
+   "reviewNote": "In the source the question reads 'corrode : acid', but the options and explanation are about collective nouns ('herd is the collective noun for cows'). The question was changed to 'herd : cow' so it matches the key (D, pod : dolphin). Please confirm.",
+   "id": "FB-V-098",
+   "category": "First Bank Aptitude",
+   "subject": "Word Relationships",
+   "topic": "Analogies",
+   "question": "Choose the pair with the most similar relationship to — herd: cow",
+   "options": {
+    "A": "shoal: bird",
+    "B": "ocean: wave",
+    "C": "pack: cat",
+    "D": "pod: dolphin"
+   },
+   "answer": "D",
+   "source": "First Bank Past Questions & Answers (PDF), Verbal Q98"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "options-garbled"
+   ],
+   "reviewNote": "The options for 'flippant' are copied from the previous question (bland, horrible, strident, sensational), so none is a true opposite (e.g. 'serious'). Edit the options or reject.",
+   "id": "FB-V-244",
+   "category": "First Bank Aptitude",
+   "subject": "Vocabulary",
+   "topic": "Antonyms",
+   "question": "Choose the word most nearly opposite in meaning to - flippant",
+   "options": {
+    "A": "bland",
+    "B": "horrible",
+    "C": "strident",
+    "D": "sensational"
+   },
+   "answer": "A",
+   "source": "First Bank Past Questions & Answers (PDF), Verbal Q244"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The key word is probably 'complement' (which can mean enhance). 'Compliment' means praise, so 'enhance' is not a good synonym. Fix the word or reject.",
+   "id": "FB-V-259",
+   "category": "First Bank Aptitude",
+   "subject": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "Choose the word most similar in meaning to - compliment",
+   "options": {
+    "A": "circumvent",
+    "B": "renounce",
+    "C": "enhance",
+    "D": "observe"
+   },
+   "answer": "C",
+   "source": "First Bank Past Questions & Answers (PDF), Verbal Q259"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "Source keys D (unsophisticated), but 'inarticulate' (unable to express oneself clearly) is closer to B (indistinct). Confirm which answer to keep.",
+   "id": "FB-V-260",
+   "category": "First Bank Aptitude",
+   "subject": "Vocabulary",
+   "topic": "Synonyms",
+   "question": "Choose the word most similar in meaning to - inarticulate",
+   "options": {
+    "A": "hedonistic",
+    "B": "indistinct",
+    "C": "moderate",
+    "D": "unsophisticated"
+   },
+   "answer": "D",
+   "source": "First Bank Past Questions & Answers (PDF), Verbal Q260"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Easy",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "The source shows no answer for this item. 'Camouflage' (B) is the correct spelling. Proposed answer B.",
+   "id": "FB-V-384",
+   "category": "First Bank Aptitude",
+   "subject": "Spelling",
+   "topic": "Correct spelling",
+   "question": "Select the correctly spelled word.",
+   "options": {
+    "A": "camoflage",
+    "B": "camouflage",
+    "C": "camorflage",
+    "D": "camorfladge Correct Answer"
+   },
+   "answer": "B",
+   "source": "First Bank Past Questions & Answers (PDF), Verbal Q384"
+  },
+  {
+   "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "explanation": "Profit = Half of Bisco Solution's Income = ½ of 180,000 = ½ x 180,000 = N90,000 V.A.T = 17% of 90,000 (We use 17% because Bisco is not registered with VISCO Tax) = N15,300 (C)",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The question states 17.5% VAT, but the source solution uses 17% (giving ₦15,300). At 17.5% the answer is ₦15,750, which is not an option. Decide which rate to keep and edit options if needed.",
+   "id": "WF1-32",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "Bisco Solutions is not registered with VISCO Tax Company and it made a profit that is half its perishable income. How much V.A.T would Bisco pay for its perishable goods.",
+   "options": {
+    "A": "N 14,000",
+    "B": "N 15,000",
+    "C": "N 15,300",
+    "D": "N 15,500",
+    "E": "N 16,000"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 1 (PDF), Q32"
+  },
+  {
+   "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "explanation": "Total Income = 50,000 + 25,000 + 40,000 = N115,000 V.A.T = 15% of 115,000 = N17,250 (A)",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The question says the profit is 40%, but the source taxes total service income (15% × ₦115,000 = ₦17,250). Taxing 40% profit gives ₦6,900, which is not an option. Reword the question or the options.",
+   "id": "WF1-33",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "If all three Companies was owned by ABC & Co Nig Ltd and ABC is registered with VISCO Tax Company. How much V.A.T would ABC & Co pay for its services if it made a profit of 40%",
+   "options": {
+    "A": "N 17,250",
+    "B": "N 17,000",
+    "C": "N 16,500",
+    "D": "N 16,250",
+    "E": "N 16,000"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 1 (PDF), Q33"
+  },
+  {
+   "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "explanation": "Since Casper is registered with Visco (Tax rate = 15%) V.A.T = 15% of 40,000(Since no cost is incurred) = N6,000(D)",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The source works out ₦6,000 but labels it (D). ₦6,000 is option E, so the proposed answer is E.",
+   "id": "WF1-34",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "Casper made service income without incurring any cost in service provision. If Casper is registered with VISCO Tax Company. How much V.A.T would it pay.",
+   "options": {
+    "A": "N 3000",
+    "B": "N 4000 N",
+    "C": "5000",
+    "D": "N 5,500",
+    "E": "N 6000"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 1 (PDF), Q34"
+  },
+  {
+   "passage": "Every business organisation operating in Nigeria must pay VAT of 17.5% on the profit it makes on goods sold or services rendered. An organisation registered with VISCO Tax Company pays a reduced tax of 15% instead. June 2013 income (₦): Annex & Co — Durables 150,000, Perishables 175,000, Services 50,000; Bisco Solutions — Durables 125,000, Perishables 180,000, Services 25,000; Casper Nig. Ltd — Durables 85,000, Perishables 200,000, Services 40,000.",
+   "explanation": "If Annex and co is not registered(V.A.T =17%) V.A.T = 17% of 100,000 = N17,000",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The source uses 17% instead of the stated 17.5% (17.5% of ₦100,000 = ₦17,500, not an option). Proposed answer C (₦17,000) follows the source.",
+   "id": "WF1-35",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "How much would Annex & Co pay for V.A.T for its Durable goods income if it is not registered with VISCO Tax Company. Profit for June for Durable goods is 100,000",
+   "options": {
+    "A": "N 12,800",
+    "B": "N 14,000",
+    "C": "N 17,000",
+    "D": "N 18,280",
+    "E": "N 19,000"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 1 (PDF), Q35"
+  },
+  {
+   "passage": null,
+   "explanation": "Correct Answer: D This answer highlights something that made Samuel's fishing performance uniquely different than his teammates. Moreover, Samuel did not make the choice to fish with alternative bait--his captain ordered him to do it. If Samuel made the choice to fish with alternative bait, it would be his poor fishing judgment that would be at fault. Similarly, the answer makes clear that no other fisherman on Samuel's boat faced the same predicament.",
+   "difficulty": "Hard",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "text-reconstructed"
+   ],
+   "reviewNote": "The question line in the source ('…minimize Company X's losses on the policies?') belongs to a different question. It was replaced with 'Which of the following, if true, most seriously weakens the argument above?' to match the options and answer (D).",
+   "id": "WF2-17",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Samuel is obviously a bad fisherman. During the past season, in which he and the five members of his team spent four months on a boat together off Dutch Harbor, AK, he caught fewer fish than any of his teammates. Which of the following, if true, most seriously weakens the argument above?",
+   "options": {
+    "A": "Two seasons ago, Samuel fished on another boat off Dutch Harbor and caught more fish than any other member of that boat.",
+    "B": "Before becoming a fisherman, Samuel piloted a fishing boat whose members regularly caught record numbers of fish.",
+    "C": "While fishing this past season, Samuel fell sick for a week and did not catch any fish during this time.",
+    "D": "Unlike the other fishermen on his boat, at the order of the captain, Samuel fished this past season with experimental bait.",
+    "E": "Amongst the fishing community in Dutch Harbor, Samuel has a reputation for being an especially bad fisherman."
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 2 (PDF), Q17"
+  },
+  {
+   "passage": "In the United Kingdom, shops include VAT (Value Added Tax) in the price of the goods they sell, so the VAT is paid by the buyer. Take the normal VAT rate as 15% of your selling price.",
+   "explanation": "Since the V.A.T is 15%. The V.A.T amount = 15% of 84.00 = £12.6",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The source takes 15% of the selling price (£12.60). If £84.00 already includes VAT, the VAT is £84 − £84/1.15 = £10.96, which is not an option. Keep B only if the 15%-of-price rule is intended.",
+   "id": "WF2-33",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "What is the V.A.T amount if a product sold for £84.00.",
+   "options": {
+    "A": "£10.50",
+    "B": "£12.60",
+    "C": "£14.70",
+    "D": "£15.80",
+    "E": "£16.90"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 2 (PDF), Q33"
+  },
+  {
+   "passage": "The Federal Inland Revenue Service (FIRS) charges VAT of 5% on the annual profit of all businesses in Nigeria. If you miss VAT for a year and are caught, you pay 7% for the missed year(s) and the present year. 2012 figures (₦): Kings Business Centre — income 500,000, expense 45,000; Shakespeare e-Centre — income 780,000, expense 70,000; Wisdom Cyber Café — income 550,000, expense 50,000. Annual profit = income − expense.",
+   "explanation": "Income increase by 10% in 2013 = 1.10 x 550,000 = 605,000 Income increase by 10% in 2014 = 1.10 x 605,000 = 665,500 Expense increase by 5% in 2013 = 1.05 x 50,000 = 52,500 Expense increase by 5% in 2014 = 1.05 x 50,000 = 55,125 Profit = Annual Income (2014) – Annual Expense (2014) = 665,500 - 55,125 = 609,875 V.A.T in 2014 = 5% of 609,875 = 30,493.75",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The question does not say which company is meant (the source uses Wisdom Cyber Café). The source's arithmetic is also wrong: 665,500 − 55,125 = 610,375, and 5% of that is ₦30,518.75, which is not an option (the source keys A, ₦30,493.75). Fix the question and options before approving.",
+   "id": "WF3-35",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Tax & VAT calculations",
+   "question": "The Annual Income and Experts increases by 10% and 5% respectively for 2 years. What is the V.A.T to be paid for 2014 (In Naira)?",
+   "options": {
+    "A": "30,493.75",
+    "B": "33,534.87",
+    "C": "35,675.66",
+    "D": "38,778.77",
+    "E": "39, 927.45"
+   },
+   "answer": null,
+   "source": "Workforce Ability Test 3 (PDF), Q35"
+  },
+  {
+   "passage": null,
+   "explanation": "An 'infringement' of the law is a breach of it.",
+   "difficulty": "Easy",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The source explanation says 'a breach' but labels it (A), which is 'a trespass'. 'A breach' is option C, so the proposed answer is C.",
+   "id": "WF4-15",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "To drive on through the red light is an infringement of the law",
+   "options": {
+    "A": "A trespass",
+    "B": "An offence",
+    "C": "A breach",
+    "D": "An invasion",
+    "E": "A brute"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 4 (PDF), Q15"
+  },
+  {
+   "passage": null,
+   "explanation": "Right Option is Depositor's Attention Required (A)",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "The source keys A ('Depositor's Attention Required'). In Nigerian banking practice, DAR on a cheque usually means 'Drawer's Attention Required' (E). Proposed answer E; please confirm.",
+   "id": "WF4-31",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "Mr Peter went to the the withdrawal counter to withdraw, the Banker at the counter on receiving his slip wrote on it D.A.R. What is D.A.R in banking tenants?",
+   "options": {
+    "A": "Depositor's Attention Required",
+    "B": "Direct Attention Required",
+    "C": "Delayed Access Remittances",
+    "D": "Deduct Applied Rate",
+    "E": "Drawer's Attention Required"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 4 (PDF), Q31"
+  },
+  {
+   "passage": null,
+   "explanation": "The Right Option is E",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-doubtful"
+   ],
+   "reviewNote": "Could not be verified. BusinessDay reported external reserves of about $48.45 billion on 6 June 2013, which does not match the keyed range (E). Check the source before approving.",
+   "id": "WF4-34",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "Nigeria Foreign Exchange Reserve Value fell to what range in April/June 2013 before it was seriously looked into",
+   "options": {
+    "A": "$56.40 - $52.60Billion",
+    "B": "$46.40 - $44.60 Billion",
+    "C": "$44.60 - $42.40 Billion",
+    "D": "$42.40 - $40.60 Billion",
+    "E": "$36.93 - $36.40 Billion"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 4 (PDF), Q34"
+  },
+  {
+   "passage": null,
+   "explanation": "The Bolden figure are the answers of each equation -8 + 10 = 2 20 – 14 = 6 4 + 2 = 6 The Value of DIAMOND is 6",
+   "difficulty": "Hard",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "text-garbled"
+   ],
+   "reviewNote": "The puzzle cannot be solved as printed: the third line gives DIAMOND48, but the source's working gives 6, and the rule behind the symbols is not explained. Fix or reject.",
+   "id": "WF4-44",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "CROSS8 + TRIANGLE10 = CIRCLE2 TRIANGLE20 + CROSS14 = SQUARE6 SQUARE4 + CIRCLE2 = DIAMOND48 CIRCLE6 + SQUARE4 = DIAMOND? The Value of DIAMOND is",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "8",
+    "E": "10"
+   },
+   "answer": null,
+   "source": "Workforce Ability Test 4 (PDF), Q44"
+  },
+  {
+   "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-01",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Efforts toward the Planar rocket have not yet begun.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q1"
+  },
+  {
+   "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-02",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Financial support provided to the ESA is proportional to each member state's gross domestic product.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q2"
+  },
+  {
+   "passage": "The European Space Agency (ESA) is the body which decides the scope and direction of European space initiatives. It is funded by its participating states, currently 18 in number. Each state contributes funding according to its own economic strength. The ESA controls the funding of existing activities such as the Planar rocket and space station projects but is also responsible for the initiation of new projects like the next generation of weather satellites. Some of the ESA projects are compulsory but others are not, in which case member states are free to choose whether they become involved. There is a direct correlation between the amount of money that a member state agrees to invest in a programme and the amount of benefit it can expect in return through contracts awarded to its domestic space industry. ESA directors are keen to maintain a high level of funding from its member states even in times of global economic downturn since they believe that a longer-term view is needed to preserve the reputation of European space technology.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-03",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "ESA member states are obliged to contribute to some of the projects managed by the ESA.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q3"
+  },
+  {
+   "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-04",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Government investment in green infrastructure projects will promote economic growth.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q4"
+  },
+  {
+   "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-05",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Many people anticipate that a flagging economy will benefit green Projects",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q5"
+  },
+  {
+   "passage": "Some commentators argue that in times of global economic uncertainty governments should be boosting flagging economies by investing in major infrastructure projects. Governments should grasp the opportunities presented to tackle global climate change, at the same time as stimulating the economy, by using this public sector investment to move towards a new low-carbon economy. Investment is needed in low-carbon (popularly referred to as 'green') projects like renewable energy generation, adapting buildings to be more energy efficient, improving transport networks and even building pipelines to carry captured CO2 to undersea storage facilities. No country is untouched by the effects of climate change and everyone acknowledges that the political will has to be found if we are to see any real changes.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-06",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Some countries are not yet affected by climate change.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q6"
+  },
+  {
+   "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-07",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Offshoring is synonymous with outsourcing.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q7"
+  },
+  {
+   "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-08",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Low wage countries may need to enhance their infrastructure to attract outsourcing contracts.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q8"
+  },
+  {
+   "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-09",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "Outsourcing providers compete aggressively for client contracts.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q9"
+  },
+  {
+   "passage": "Outsourcing – purchasing services from an external supplier rather than performing the work internally – is a popular but politically sensitive means of cutting costs. There has been an increasing use of third parties for HR functions, such as managing payroll and other employee data, and for traditional Finance functions, such as invoice services. The manufacture of goods has even become part of this trend; though the design function is typically kept in-house. Third party call centre operatives can offer customer service expertise that may be more expensive to provide in-house. \"Offshoring\", when functions are moved abroad, often to India or China, where the average wage is considerably lower raises job protection issues. The potential profits from outsourcing operations encourage underdeveloped countries to invest in the necessary educational infrastructure and skills training that are required to support such business. Still, higher corporate profits may be seen to be at the expense of low-wage economies, and the cost benefits are not always passed on to the consumer. Additionally the consumer may not benefit from an improved quality of customer service. Outsourcing decreases prices in another way – the competitive marketplace in which service providers companies operate gets squeezed.",
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-10",
+   "category": "Workforce Ability Test",
+   "subject": "Verbal Reasoning",
+   "topic": "Reading comprehension (True / False / Cannot say)",
+   "question": "The outsourcing trend has led to a reduction in the cost of consumer goods.",
+   "options": {
+    "A": "True",
+    "B": "False",
+    "C": "Cannot say"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q10"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-11",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "Her approaches cut him to the quick. This means that he",
+   "options": {
+    "A": "Was made to eat quickly",
+    "B": "Was wounded",
+    "C": "Was deeply hurt",
+    "D": "Began to speak angrily",
+    "E": "Was tortured"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q11"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-12",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "Nonso's father gave him a free hand to run the family business. This means that his Father",
+   "options": {
+    "A": "Assisted him freely",
+    "B": "Allowed him to make his own decisions",
+    "C": "Made him sole owner of the business",
+    "D": "Allowed him freedom of movement in the premises",
+    "E": "Made him to leave the business"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q12"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-13",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "The lady swallowed the whole story hook, line and sinker. This means that the lady",
+   "options": {
+    "A": "Totally delivered the story",
+    "B": "Totally believed the story",
+    "C": "Had her doubts about the story",
+    "D": "Thoroughly enjoyed the story",
+    "E": "Totally disbelieved the story"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q13"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-14",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "The government has approved a new salary structure as an incentive for workers",
+   "options": {
+    "A": "A reward",
+    "B": "An encouragement",
+    "C": "A package",
+    "D": "An advance",
+    "E": "A promise"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q14"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-15",
+   "category": "Workforce Ability Test",
+   "subject": "English Usage",
+   "topic": "Idioms & expressions",
+   "question": "She was reprimanded by her boss for negligence",
+   "options": {
+    "A": "Sacked",
+    "B": "Rebuked",
+    "C": "Punished",
+    "D": "Surcharged",
+    "E": "Charged"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q15"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-27",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Word problems",
+   "question": "If 25 students took an exam and 4 of them failed, what percent of them passed?",
+   "options": {
+    "A": "84",
+    "B": "88",
+    "C": "90",
+    "D": "100",
+    "E": "102"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q27"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-28",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Word problems",
+   "question": "The price of a can of soup was increased by 20%. How many cans can be purchased for the amount of money that used to buy 300 cans?",
+   "options": {
+    "A": "200",
+    "B": "240",
+    "C": "250",
+    "D": "300",
+    "E": "350"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q28"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-29",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Word problems",
+   "question": "A hospital has enough pills on hand to treat 10 patients for 14 days. How long will the pills last if there are 35 patients.",
+   "options": {
+    "A": "4",
+    "B": "5",
+    "C": "6",
+    "D": "7",
+    "E": "8"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q29"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-30",
+   "category": "Workforce Ability Test",
+   "subject": "Numerical Reasoning",
+   "topic": "Word problems",
+   "question": "John can read 72 pages per hour. At this rate, how many pages can he read in 72 minutes",
+   "options": {
+    "A": "68.4",
+    "B": "86.4",
+    "C": "88.4",
+    "D": "89.2",
+    "E": "92.4"
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q30"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-31",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "A banking institution that avoids making interest from it's customers is the",
+   "options": {
+    "A": "Islamic Bank",
+    "B": "Arabic Bank",
+    "C": "Central Bank",
+    "D": "Regional Bank",
+    "E": "Microfinance Bank"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q31"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided. None of the options names a central bank, which is the usual answer ('lender of last resort'). Edit the options before approving.",
+   "id": "WF5-32",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "A Bank that provides liquidity to the banking System and act as the lender of last resort in the event of crisis is the",
+   "options": {
+    "A": "SenateBank",
+    "B": "National Bank",
+    "C": "World bank",
+    "D": "Commercial Bank",
+    "E": "Continental Bank"
+   },
+   "answer": null,
+   "source": "Workforce Ability Test 5 (PDF), Q32"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-33",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "After the first capitalization screening exercise where 5 banks were found to be insolvent. The CBN improved the banks liquidity by injecting",
+   "options": {
+    "A": "620 billions",
+    "B": "500 billions",
+    "C": "420 billions",
+    "D": "300 billions",
+    "E": "220 billions"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q33"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-34",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "Dr J.O sanusi was the governor CBN which period",
+   "options": {
+    "A": "1992 – 1997",
+    "B": "1997 – 2002",
+    "C": "1999 – 2004",
+    "D": "2000 – 2005",
+    "E": "2009 – 2013"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q34"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": true,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-35",
+   "category": "Workforce Ability Test",
+   "subject": "General Knowledge",
+   "topic": "Banking & finance",
+   "question": "Tom was inelligible to vote at the general elections because he was under the age of eighteen, this makes him a",
+   "options": {
+    "A": "Criminal",
+    "B": "Offender of the law",
+    "C": "Minor",
+    "D": "Major",
+    "E": "Convict"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q35"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer D was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-36",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Families with 2-3 children are more likely to own a cat than are members of any other demographic group. The popular belief that single, old ladies are more likely to be feeding cats than a family, must therefore be false.\nThere is a problem in the argument because…",
+   "options": {
+    "A": "The author does not supply any information about demographic groups other than families with 2-3 children.",
+    "B": "The author depends on a popular belief rather than documented research.",
+    "C": "The author does not specify the precise types and ages of cats involved.",
+    "D": "The author fails to point out the difference between owning cats and feeding possibly stray cats.",
+    "E": "The author might be working for a cat-food factory."
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 5 (PDF), Q36"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-37",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Last year, inflation in Canada stood at 2%, but this year inflation is just 0.7%. However, this downwards trend might stop, and inflation might go back up next year.\nWhich of the following, if true, most strengthens the conclusion?",
+   "options": {
+    "A": "Inflation figures are calculated using a sample of economic data, and not all the available data.",
+    "B": "Low inflation figures generally last for periods of at least 3 years.",
+    "C": "Government intervention cannot affect the rate of inflation to any significant degree.",
+    "D": "The 0.7% figure represents a 15-year low in Canada.",
+    "E": "The economic crisis, which lowered inflation figures this year, is expected to be over before next year starts."
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q37"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer D was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-38",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Which of the following is the most logical completion of the passage below? In the 1940s, the introduction of the 33 rpm long-playing vinyl record completely changed the way we listen to music. The breakable and three minute 78 rpm record soon disappeared from the marketplace. In our day, the compact disk, superior in quality and convenience, has replaced the vinyl long-playing record and will.",
+   "options": {
+    "A": "increase the size of the record-buying public.",
+    "B": "increase the profits of the record industry.",
+    "C": "drive the 78 rpm record from the second-hand market.",
+    "D": "make the manufacture of phonographs that play 33 rpm records unnecessary.",
+    "E": "encourage the growth of computer-generated music."
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 5 (PDF), Q38"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-39",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Most people who betray their country through some form of espionage are driven by irrational desires to feel powerful or important, to seek revenge, or even to take risks. If these people were thinking rationally, they would not be involved in such self-destructive behavior.\nThe argument above rests on which of the following assumptions",
+   "options": {
+    "A": "Self-destruction is the most frequent result of espionage.",
+    "B": "The desire to feel powerful is always irrational.",
+    "C": "Those involved in espionage do not have rational reasons for their behavior.",
+    "D": "Espionage is rarely a successful way to gain revenge.",
+    "E": "Risk-taking is a less frequent motivation for espionage than the desire to feel important"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q39"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-40",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Fran: I want to stay out of Professor Caldwell's classes if I can. I've heard she's very strict when it comes to giving ou the grades. Sid: That's not true. My friend Phil took her class last year, and she gave her an A From the conservation above it can be inferred that Sid interpreted Fran's statement to mean that Professor Caldwell……",
+   "options": {
+    "A": "makes unfair demands on her students",
+    "B": "Only gives good grades to afew favored students",
+    "C": "Has become increasingly strict in her grading over the past year",
+    "D": "Gives out fewer good grades than most teachers in the department.",
+    "E": "Never gives out grades of A"
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q40"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer D was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-41",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "In a laboratory study 160 rabbits in an experimental group were injected with serum D. While 160 rabbits in a control group were injected with a harmless sugsar solution within two weeks, 39% of the experimental group rabbits had contracted jungle fever, a highly contagious and usually fatal disease. Therefore,jungle fever must be caused by some substance similar to the substance found in Serum D.\nThe above argument would mostgreatly strengthened if it were shown that",
+   "options": {
+    "A": "The normal rate of jungle fever among rabbits is less than0.01%",
+    "B": "40% of the rabbits in the control group had also contracted jungle fever within two weeks",
+    "C": "Serum D contains substances extracted from the root of a certain poisonous jungle wildflower",
+    "D": "The blood of jungle fever victims invariably contains a high level of a certain toxic substance also found in serum D.",
+    "E": "Nearly all the rabbits who contracted jungle fever died within two days of the appearance of the first symptoms"
+   },
+   "answer": "D",
+   "source": "Workforce Ability Test 5 (PDF), Q41"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-42",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "The high level of violence in children's television programming today has often been cited as an explanation for the increased violence in our society as a whole. And in fact, some recent studies show that the level of TV violence has increased considerably over the past twenty years. However, other studies indicate that the level, while high is only slightly greater than it was twenty years ago.\nAll of the following, if true, would be useful in explaining the above EXCEPT",
+   "options": {
+    "A": "Numerous studies of TV violence have been conducted in the past twenty years, and their results were not always in agreement",
+    "B": "All those involved in conducting the studies cited had the same perception of what constitutes \"violence\" in TV programming",
+    "C": "Despite their best efforts at impartiality, those who conducted studies of TV violence sometimes allow their preconceived ideas to affect their findings",
+    "D": "Many factors other than TV violence have a significance effect on the level of violence in society",
+    "E": "The methodology generally used in studies of TV violence has changed considerably over the past twenty years."
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q42"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer B was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-43",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Prior to the development of the \"horseless carriage\" around the start of the twentieth century, horses in ourcities left tons of unsightly, messy and maladrous manure on our streets. Based on this fact alone there is no question that by any measure, the automobile has been a boon to humankind.\nWhich of the following, if true, most seriously weakens the, argument above?",
+   "options": {
+    "A": "Air pollution caused by automobile exhaust is less deleterious to health than that caused by horse manure.",
+    "B": "In the nineteenth century, almost as many people were killed each year by horse-drawn conveyances as are killed today by automobiles.",
+    "C": "In many cities, automobiles traffic has been banned from large downtown area to provide room for pedestrian mails.",
+    "D": "Compared to horse- drawn carriages, automobiles are less efficient in terms of the energy required to operate them",
+    "E": "Automobiles enable people to travel greater distances in less time than did the horse-drawn conveyances."
+   },
+   "answer": "B",
+   "source": "Workforce Ability Test 5 (PDF), Q43"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-44",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "At the end of the nineteenth century, most Americans lived in houses in rural areas and dogs were by far the most popular type of pet. Today, however, the majority of Americans live in urban apartments and more peoplekeep cats than any other animal.\nWhich of the following conclusions is most strongly supported by the statements above?",
+   "options": {
+    "A": "City life is more congenital than country life for people and their pets",
+    "B": "Cats are more appropriate as pets for apartment dwellers than are dogs",
+    "C": "Today as compared to the past, more people prefer having cats as pets than dogs",
+    "D": "Dogs who live in city apartments are often unhealthy and unhappy",
+    "E": "Dogs have decreased in popularity due to city ordinances restricting the maintenance or pets in apartments."
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q44"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-45",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "MARY: All of the graduates from Midland High School go to State College. ANN: I don't know. Some of the students at State College come from North Hill High School Ann's response shows that she has interpreted Mary's remark to mean that",
+   "options": {
+    "A": "Most of the students from North Hills High School attend State College",
+    "B": "None of the students at State college are from Midland High Schol",
+    "C": "Only students from Midland High School attend State College",
+    "D": "Midland High School is a better school than North High Hill School",
+    "E": "Some Midland High School graduates do not attend college."
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q45"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-46",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "All students have submitted applications for admission. Some of the applications for admission have not been acted upon, therefore some more student will be accepted.\nThe logic of which of the following is most similar to that of the argument above?",
+   "options": {
+    "A": "Some of the barrels have not yet been loaded on the truck, but all of the apples have been put into barrels. So, some more apples will be loaded onto the truck.",
+    "B": "All students who received passing marks were juniors. X received a passing mark. Therefore, X is a junior",
+    "C": "Some chemicals will react with glass bottles, but not with plastic bottles. Therefore, those chemicals should be kept in plastic bottles and not glass ones",
+    "D": "All advertising must be approved by the Council before it is aired. This television spot for a new cola has not yet been approved by the council. Therefore, it is not to be aired until the council make its decision.",
+    "E": "There are six blue marbles and three red marbles in this jar. Therefore, if I blindly pick out seven marbles, there should be two marbles left to pick."
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q46"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer A was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-47",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "Some Alphas are not Gammas, All Betas are Gammas Which of the following conclusions can be deduced from the two statements above?",
+   "options": {
+    "A": "Some Alphas are not betas",
+    "B": "No Gammas are Alphas",
+    "C": "All Gammas are Betas",
+    "D": "All Alphas are Gammas",
+    "E": "Some Alphas are Gammas"
+   },
+   "answer": "A",
+   "source": "Workforce Ability Test 5 (PDF), Q47"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-48",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "ALI: If an alien species ever visited Earth, it would surely be because they were looking for other intelligent species with whom they could communicate. Since we have not been contacted by aliens, we may conclude that none have ever visited this planet AMY: Or, perhaps, they did not think human beings intelligent.\nHow is Amy's response related to Al's argument?",
+   "options": {
+    "A": "She misses Ali's point entirely",
+    "B": "She attacks Ali personally rather than his reasoning",
+    "C": "She point out that Ali made an unwarranted assumption",
+    "D": "She ignores the detailed internal development of Ali's logic",
+    "E": "She introduces a false analogy"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q48"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer C was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-49",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "I maintain that the best way to solve our company's present financial crisis is to bring out a new line of goods. I challenge anyonewho disagrees with this proposed course of action to show that it will not work.\nA flaw in the preceding argument is that it",
+   "options": {
+    "A": "Employs group classifications without regard to individuals",
+    "B": "Introduces an analogy which is weak",
+    "C": "Attempts to shift the burden of proof to those who would object to the plan",
+    "D": "Fails to provide statistical evidence to show that the plan will actually succeed",
+    "E": "Relies upon a discredited economic theory"
+   },
+   "answer": "C",
+   "source": "Workforce Ability Test 5 (PDF), Q49"
+  },
+  {
+   "passage": null,
+   "explanation": "",
+   "difficulty": "Medium",
+   "image": null,
+   "shuffleOptions": false,
+   "status": "pending",
+   "flags": [
+    "answer-missing"
+   ],
+   "reviewNote": "No answer key was provided for this booklet. Suggested answer E was worked out by Claude and is UNVERIFIED — check it before approving.",
+   "id": "WF5-50",
+   "category": "Workforce Ability Test",
+   "subject": "Critical Reasoning",
+   "topic": "Arguments & inference",
+   "question": "I. Whenever some of the runners are leading off and all of the infielders are playing in, all of the batters attempt to bunt. II. Some of the runners are leading off but some of the batters are not attempting to bunt.\nWhich of the following conclusions can be deduced from the two statements above?",
+   "options": {
+    "A": "Some of the runners are not leading off",
+    "B": "Some of the batters are attempting to bunt",
+    "C": "None of the infielders is playing in",
+    "D": "All of the infielders are playing in",
+    "E": "Some of the infielders are not playing in."
+   },
+   "answer": "E",
+   "source": "Workforce Ability Test 5 (PDF), Q50"
+  }
+ ]
+}
