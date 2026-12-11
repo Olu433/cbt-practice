@@ -351,6 +351,29 @@ for t, groups in WF_EX.items():
             num_item(f"WF{t}-N{n:02d}", "Workforce Ability Test", wf_src(t), n, raw["question"], opts, raw["answer"], raw["explanation"],
                      ex, intro, WF_VERIFY[(t, n)], no_key=(t == 5))
 
+# ---------------------------------------------------------------- Abstract reasoning (figures cropped from the PDF pages)
+import json as _json
+TOPIC = [("odd one out", "Odd one out"), ("grid", "Complete the grid"), ("statement", "Analogies"), ("neither group", "Groups"), ("series", "Series"), ("next", "Series")]
+for it in _json.load(open("fb_abstract.json")):
+    n = 5 if "odd one" in it["question"] else 4
+    bank.append(q(id=f"FB-A-{it['no']:02d}", category="First Bank Aptitude", subject="Abstract Reasoning",
+                  topic=next(t for k, t in TOPIC if k in it["question"]), difficulty="Medium", question=it["question"],
+                  options={L: f"Figure {L}" for L in "ABCDE"[:n]}, answer=it["answer"], explanation=it["explanation"],
+                  image=it["image"], shuffleOptions=False, source=f"{FB_SRC}, Abstract Reasoning Q{it['no']}"))
+for it in _json.load(open("wf_abstract.json")):
+    bank.append(q(id=f"WF{it['test']}-A{it['no']}", category="Workforce Ability Test", subject="Abstract Reasoning", topic="Series",
+                  difficulty="Medium", question="Which figure comes next in the sequence (or replaces the missing figure)?",
+                  options={L: f"Figure {L}" for L in "ABCDE"}, answer=it["answer"], explanation=it["explanation"], image=it["image"],
+                  shuffleOptions=False, source=f"Workforce Ability Test {it['test']} (PDF), Q{it['no']}"))
+
+# ---------------------------------------------------------------- Solve everything that was in the review queue
+import resolve
+print("solved", resolve.apply(bank, report))
+
+# ---------------------------------------------------------------- Original Workforce-style practice set
+from original import ORIGINAL
+for o in ORIGINAL: bank.append(q(**o))
+
 # ---------------------------------------------------------------- Samples
 def num(s):
     s = s.replace("₦", "").replace(",", "").replace("%", "").replace("km/h", "").replace("km", "").replace("−", "-").strip()
@@ -370,7 +393,7 @@ for i, (topic, diff, text, opts, ans, expl) in enumerate(ENGLISH, 1):
 # ---------------------------------------------------------------- Validation, de-duplication
 def fp(x):
     norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
-    return hashlib.sha1((norm(x["passage"]) + norm(json.dumps(x.get("exhibits"))) + "|" + norm(x["question"]) + "|" + "|".join(sorted(norm(v) for v in x["options"].values()))).encode()).hexdigest()
+    return hashlib.sha1((norm(x["passage"]) + norm(json.dumps(x.get("exhibits"))) + "|" + (x.get("image") or "")[-80:] + "|" + norm(x["question"]) + "|" + "|".join(sorted(norm(v) for v in x["options"].values()))).encode()).hexdigest()
 final, seen = [], {}
 for x in bank:
     k = fp(x)
@@ -419,7 +442,8 @@ lines += ["", "## Numerical questions with data tables", "",
           "", "- Bar and line charts were read by eye, as a candidate would, so those values are approximate. Each such table says so.",
           "- Pie charts became tables of percentages; the bar charts of warranty claims and optional extras became percentage tables.",
           "- First Bank numerical Q97 and Q99 repeat Q96 and Q9 word for word and were merged."]
-for title, key in [("Corrected during import (still approved)", "corrected"), ("Flagged — sent to the review queue", "flagged"),
+lines += ["", "## Original practice set", "", f"{sum(1 for x in final if x['category'] == 'Workforce Practice (Original)')} Workforce-style questions written for this app (numerical with data tables, True/False/Cannot say passages, assumptions). Numerical answers are computed from the tables by `tools/original.py`."]
+for title, key in [("Solved from the review queue (now approved)", "solved"), ("Corrected during import (still approved)", "corrected"), ("Flagged during import (every one has since been solved — see above)", "flagged"),
                    ("Duplicates merged", "duplicates"), ("Not imported (and why)", "skipped")]:
     lines += ["", f"## {title}", ""] + [f"- {l}" for l in report[key]]
 open(f"{APP}/IMPORT_REPORT.md", "w").write("\n".join(lines) + "\n")

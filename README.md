@@ -2,7 +2,7 @@
 
 A static, browser-only computer-based-test (CBT) platform for practising multiple-choice aptitude questions. It runs timed exams with one question at a time, survives refreshes, and shows results by subject, a review of mistakes with explanations, bookmarks, revision drills and your progress over time. There is no server: everything is stored in the browser.
 
-It ships with **820 exam-ready questions** taken from your First Bank and Workforce Ability Test PDFs (plus 51 demo Mathematics/English questions), including 146 numerical-reasoning questions shown with their data tables, and **74 more in a review queue** that need your decision first. See [`IMPORT_REPORT.md`](IMPORT_REPORT.md) for what was imported, corrected, flagged, merged or skipped, and why.
+It ships with **1,074 exam-ready questions** and an empty review queue: every question from your First Bank and Workforce Ability Test PDFs has a checked answer and explanation, including 146 numerical-reasoning questions shown with their data tables and 120 abstract-reasoning picture questions, 60 original Workforce-style questions written for this app, and 51 demo Mathematics/English questions. See [`IMPORT_REPORT.md`](IMPORT_REPORT.md) for what was imported, corrected, flagged, merged or skipped, and why.
 
 ## Quick start
 
@@ -164,4 +164,4 @@ tools/                        PDF → JSON scripts
 
 ## Notes on the bundled questions
 
-These come from third-party practice booklets, and those booklets contain errors. Where an answer or question was clearly wrong it was corrected and listed in the report. Anything doubtful was left out of exams and put in the review queue with an explanation and, where possible, a proposed answer. Workforce Test 5 had no answer key, so its questions carry *unverified* suggested answers that you should check before approving.
+These come from third-party practice booklets, and those booklets contain errors. Where an answer or question was clearly wrong it was corrected and listed in the report. Every doubtful item was then worked through: the answer was re-derived (numerical answers recomputed from the data tables), the wording or options fixed where the booklet was broken, and an explanation written. Workforce Test 5 had no answer key, so all of its answers were worked out for this app. The report lists each fix.
