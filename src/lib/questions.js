@@ -9,7 +9,8 @@ const norm = (s) => clean(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 export function fingerprint(q) {
   const opts = Object.values(q.options || {}).map(norm).sort().join('|');
   const data = q.exhibits?.length ? norm(JSON.stringify(q.exhibits)) : '';
-  return `${norm(q.passage)}${data}#${norm(q.question)}#${opts}`;
+  const img = q.image ? `${q.image.length}:${q.image.slice(-60)}` : ''; // picture questions share their wording
+  return `${norm(q.passage)}${data}${img}#${norm(q.question)}#${opts}`;
 }
 
 const LETTER_REF = /\b[Oo]ption\s*\(?[A-H]\b|\([A-H]\s?\)|\b[A-H]\s+is\s+(?:the\s+)?(?:best|correct|right)|answers? [A-H]\b/;

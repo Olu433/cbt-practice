@@ -136,6 +136,11 @@ describe('data tables', () => {
     expect(question.exhibits[0].rows).toEqual([['Jan', 34], ['Feb', 47]]);
     expect(normalizeQuestion({ question: 'x', options: ['1', '2'], answer: 'A', exhibits: [{ rows: 'oops' }] }).problems).toContain('A data table is not in the expected format');
   });
+  it('treats picture questions with the same wording but different figures as different', () => {
+    const a = { ...mk('P', 'Abstract'), image: 'data:image/png;base64,AAAA1111' };
+    const b = { ...mk('P', 'Abstract'), image: 'data:image/png;base64,BBBB2222' };
+    expect(fingerprint(a)).not.toBe(fingerprint(b));
+  });
   it('treats the same question with different data as different questions', () => {
     const a = { ...mk('A', 'N'), exhibits: [table] };
     const b = { ...mk('A', 'N'), exhibits: [{ ...table, rows: [['Jan', 35]] }] };

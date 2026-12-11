@@ -35,8 +35,8 @@ export function QuestionCard({ q, order, selected, onSelect, reveal = false, num
           </>}
         </section>
       )}
+      {q.image && <img className="qimage" src={q.image} alt="Figure for this question" />}
       <p className="qtext">{q.question}</p>
-      {q.image && <img className="qimage" src={q.image} alt="Diagram for this question" />}
       <div className="options" role="radiogroup" aria-label="Answer options">
         {keys.map((key, i) => {
           const isSel = selected === key;

@@ -9,7 +9,7 @@ It ships with **820 exam-ready questions** taken from your First Bank and Workfo
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # 27 unit tests (selection, shuffling, scoring, timer, persistence, importers, data tables, bank integrity)
+npm test           # 28 unit tests (selection, shuffling, scoring, timer, persistence, importers, data tables, bank integrity)
 npm run build      # production build in dist/
 npm run preview    # serve the build locally
 ```
@@ -109,6 +109,12 @@ For data-interpretation questions, add one or more tables in `exhibits`; they ap
 - A template is at `public/data/sample-import.json` (also downloadable from the Import tab).
 
 **Text (TXT) import** reads the usual past-question layout — `12) question`, `A. …` options (one per line or all on one line), `Answer: B`, `Explanation: …`. Everything from a text file goes to the review queue, because answer keys in source files are sometimes wrong.
+
+## Private question packs
+
+Paid or licensed study packs should not go into `public/data/`, because everything there is published on your GitHub Pages site. Import them in the app instead: **Question bank → Import → choose the `.json` file → Check file → Import**. They are then stored only in that browser (back them up with Settings → Download backup), and they never reach the repository. `.gitignore` excludes a `private/` folder and any `*-pack.json` file, so you can keep the file next to the project without committing it by accident.
+
+Picture questions (abstract reasoning) carry their figure in the `image` field as a `data:` URL, so a pack file works offline and needs nothing else.
 
 ## Import pipeline and future AI extraction
 

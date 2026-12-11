@@ -2,3 +2,7 @@ node_modules
 dist
 .DS_Store
 *.log
+
+# Private question packs (import them in the app; never publish them)
+private/
+*-pack.json

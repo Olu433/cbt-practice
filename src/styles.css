@@ -253,7 +253,8 @@ button.qrow-text:hover { text-decoration: underline; }
 .passage p { font-family: var(--serif); font-size: 1rem; line-height: 1.7; margin: 8px 0 0; max-width: 72ch; }
 .passage-toggle { background: none; border: 0; padding: 0; font: inherit; font-size: .82rem; color: var(--ink-3); cursor: pointer; font-weight: 600; }
 .qtext { white-space: pre-line; font-family: var(--serif); font-size: 1.2rem; line-height: 1.55; margin: 0 0 20px; max-width: 70ch; }
-.qimage { max-width: 100%; border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 16px; }
+.qimage { display: block; max-width: 100%; width: 640px; height: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 16px; padding: 8px; }
+[data-theme='dark'] .qimage { filter: none; }
 .options { display: grid; gap: 8px; }
 .option { display: flex; align-items: center; gap: 14px; text-align: left; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface);
   border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; cursor: pointer; min-height: 52px; }

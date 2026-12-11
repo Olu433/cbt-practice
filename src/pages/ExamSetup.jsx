@@ -10,6 +10,8 @@ const PRESETS = [
     rows: { 'Critical Reasoning': 10, 'Verbal Reasoning': 12, 'Numerical Reasoning': 12, 'Word Relationships': 6, Vocabulary: 6, Spelling: 4 } },
   { name: 'Workforce Ability Test', category: 'Workforce Ability Test', minutes: 50,
     rows: { 'Verbal Reasoning': 15, 'Critical Reasoning': 12, 'Numerical Reasoning': 18, 'English Usage': 3, 'General Knowledge': 2 } },
+  { name: 'Workforce Online-style test', category: 'Workforce Online Pack', minutes: 50,
+    rows: { 'Numerical Reasoning': 18, 'Verbal Reasoning': 16, 'Critical Reasoning': 8, 'Abstract Reasoning': 8 } },
   { name: 'Numerical reasoning drill', category: 'All', minutes: 25, rows: { 'Numerical Reasoning': 20 } },
   { name: 'Mixed quick test', category: 'All', minutes: 15, rows: { 'Critical Reasoning': 5, 'Verbal Reasoning': 5, Vocabulary: 5 } },
 ];
